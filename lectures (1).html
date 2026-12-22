@@ -1,0 +1,2706 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef6ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1222" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex, nofollow">
+<title>[시호] 겨울방학 학원 대체 강의</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Black+Han+Sans&family=Do+Hyeon&family=Jua&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+  /* =========================================================
+     겨울방학 학원 대체 강의 — design tokens
+     아이스 블루 · 스카이 · 골드 포인트 · 딥 네이비 히어로
+     ========================================================= */
+  :root{
+    color-scheme: light dark;
+    --bg:#EEF6FF;
+    --paper:#FFFFFF;
+    --paper-2:#F3F9FF;
+    --ink:#0D1B33;
+    --ink-soft:#2D4664;
+    --muted:#55708F;
+    --line:#D9E8FA;
+    --line-2:#B9D3F0;
+    --blue:#2563EB;
+    --blue-deep:#1D4ED8;
+    --blue-soft:#E3EEFF;
+    --sky:#38BDF8;
+    --sky-deep:#0369A1;
+    --sky-soft:#E0F4FF;
+    --gold:#F59E0B;
+    --gold-deep:#8F4506;
+    --gold-soft:#FFF6E0;
+    --gold-line:#F8D79B;
+    --mint:#10B981;
+    --mint-deep:#047857;
+    --mint-soft:#E3FAF2;
+    --mint-line:#9FE5CC;
+    --bad:#DC2626;
+    --bad-deep:#B91C1C;
+    --bad-soft:#FDECEC;
+    --bad-line:#F3B4B4;
+    --on-strong:#FFFFFF;
+    --on-bad:#FFFFFF;
+    --chip-kor-bg:#E3EEFF;  --chip-kor-fg:#1D4ED8;
+    --chip-math-bg:#D9F2FF; --chip-math-fg:#075985;
+    --chip-mix-bg:#EDE7FE;  --chip-mix-fg:#5B21B6;
+    --chip-soc-bg:#FFF0CC;  --chip-soc-fg:#8A4106;
+    --hero-grad:
+      radial-gradient(120% 100% at 88% -12%, rgba(56,189,248,.42) 0%, rgba(56,189,248,0) 56%),
+      radial-gradient(80% 90% at -6% 108%, rgba(251,191,36,.22) 0%, rgba(251,191,36,0) 60%),
+      linear-gradient(162deg,#17396A 0%,#0E2246 55%,#08152B 100%);
+    --hero-date-bg:rgba(255,255,255,.10);
+    --hero-date-line:rgba(125,211,252,.34);
+    --btn-grad:linear-gradient(180deg,#4C91FF 0%,#2563EB 100%);
+    --btn-edge:#1B4FCB;
+    --btn-shadow:0 5px 0 var(--btn-edge), 0 12px 22px rgba(37,99,235,.24);
+    --done-grad:linear-gradient(180deg,#F6FEFB 0%,#FFFFFF 72%);
+    --done-ribbon:linear-gradient(135deg,#E4FAF1 0%,#F6FDFA 100%);
+    --shadow:0 14px 32px rgba(18,60,110,.10);
+    --shadow-sm:0 2px 0 #E5F0FC, 0 8px 18px rgba(18,60,110,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0A1222;
+      --paper:#121D35;
+      --paper-2:#17253F;
+      --ink:#EAF2FF;
+      --ink-soft:#C3D6EF;
+      --muted:#90A7C8;
+      --line:#22314D;
+      --line-2:#33496C;
+      --blue:#5B9BFF;
+      --blue-deep:#93C5FD;
+      --blue-soft:#172B4C;
+      --sky:#38BDF8;
+      --sky-deep:#7DD3FC;
+      --sky-soft:#12263F;
+      --gold:#FBBF24;
+      --gold-deep:#FCD34D;
+      --gold-soft:#2A2210;
+      --gold-line:#4A3A15;
+      --mint:#34D399;
+      --mint-deep:#6EE7B7;
+      --mint-soft:#0E2A25;
+      --mint-line:#1E5647;
+      --bad:#F87171;
+      --bad-deep:#FCA5A5;
+      --bad-soft:#3B1620;
+      --bad-line:#6E2B38;
+      --on-strong:#052E20;
+      --on-bad:#2B0707;
+      --chip-kor-bg:#172B4C;  --chip-kor-fg:#93C5FD;
+      --chip-math-bg:#0F2C40; --chip-math-fg:#7DD3FC;
+      --chip-mix-bg:#241C42;  --chip-mix-fg:#C4B5FD;
+      --chip-soc-bg:#2A2210;  --chip-soc-fg:#FCD34D;
+      --hero-grad:
+        radial-gradient(120% 100% at 88% -12%, rgba(56,189,248,.30) 0%, rgba(56,189,248,0) 56%),
+        radial-gradient(80% 90% at -6% 108%, rgba(251,191,36,.14) 0%, rgba(251,191,36,0) 60%),
+        linear-gradient(162deg,#0F2A52 0%,#0A1A35 55%,#060F1F 100%);
+      --hero-date-bg:rgba(255,255,255,.07);
+      --btn-grad:linear-gradient(180deg,#3F7DF0 0%,#2557C9 100%);
+      --btn-edge:#16357C;
+      --btn-shadow:0 5px 0 var(--btn-edge), 0 12px 22px rgba(0,0,0,.45);
+      --done-grad:linear-gradient(180deg,#0F2A24 0%,#121D35 72%);
+      --done-ribbon:linear-gradient(135deg,#0E2A25 0%,#152744 100%);
+      --shadow:0 16px 34px rgba(0,0,0,.45);
+      --shadow-sm:0 2px 0 #0A1120, 0 8px 18px rgba(0,0,0,.32);
+    }
+  }
+
+  /* base */
+  *,*::before,*::after{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    min-height:100vh;
+    font-family:"Pretendard","Malgun Gothic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    color:var(--ink);
+    background:
+      radial-gradient(760px 460px at 4% -8%, #D6E9FF 0%, rgba(214,233,255,0) 62%),
+      radial-gradient(700px 440px at 100% -4%, #DDF2FF 0%, rgba(221,242,255,0) 58%),
+      radial-gradient(660px 420px at 50% 104%, #E6F0FF 0%, rgba(230,240,255,0) 62%),
+      var(--bg);
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(circle at 2px 2px, rgba(15,50,100,.05) 1.2px, transparent 1.4px) 0 0/26px 26px;
+  }
+  @media (prefers-color-scheme: dark){
+    body{
+      background:
+        radial-gradient(760px 460px at 4% -8%, #122A4A 0%, rgba(18,42,74,0) 62%),
+        radial-gradient(700px 440px at 100% -4%, #102740 0%, rgba(16,39,64,0) 58%),
+        radial-gradient(660px 420px at 50% 104%, #122240 0%, rgba(18,34,64,0) 62%),
+        var(--bg);
+    }
+    body::before{background:radial-gradient(circle at 2px 2px, rgba(120,180,255,.055) 1.2px, transparent 1.4px) 0 0/26px 26px}
+  }
+  h1,h2,h3,h4,p,ul,ol,li,figure{margin:0}
+  ul,ol{padding:0;list-style:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  a{-webkit-tap-highlight-color:transparent}
+  :where(button,a,[tabindex]):focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:14px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  .wrap{
+    position:relative;z-index:1;
+    max-width:1040px;margin:0 auto;
+    padding:14px 14px calc(30px + env(safe-area-inset-bottom));
+  }
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;overflow:hidden;isolation:isolate;
+    border-radius:30px;
+    padding:24px 20px 20px;
+    background:var(--hero-grad);
+    box-shadow:0 18px 38px rgba(8,32,72,.28);
+    color:#F5FAFF;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:radial-gradient(circle at 2px 2px, rgba(190,225,255,.15) 1.3px, transparent 1.6px) 0 0/22px 22px;
+    -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,0) 78%);
+    mask-image:linear-gradient(180deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,0) 78%);
+  }
+  .kicker{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;
+    font-weight:700;font-size:15px;letter-spacing:.16em;line-height:1;
+    color:#7DD3FC;
+  }
+  .hero-title{
+    margin-top:12px;
+    display:flex;flex-direction:column;
+    font-family:"Black Han Sans","Jua",sans-serif;font-weight:400;
+    font-size:clamp(36px,10.6vw,62px);line-height:1.1;letter-spacing:-.01em;
+  }
+  .ht-line{display:block}
+  .ht-1{color:#FFFFFF}
+  .ht-2{
+    background:linear-gradient(92deg,#7DD3FC 0%,#BAE6FD 42%,#FDE68A 100%);
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:#7DD3FC;
+  }
+  .hero-sub{
+    margin-top:13px;
+    font-size:clamp(14.5px,4vw,17px);font-weight:600;letter-spacing:-.01em;line-height:1.45;
+    color:#C9DEF7;
+  }
+  .hero-datebar{
+    margin-top:18px;max-width:100%;
+    display:inline-flex;align-items:center;gap:9px;
+    padding:7px 8px 7px 13px;border-radius:999px;
+    background:var(--hero-date-bg);border:1px solid var(--hero-date-line);
+  }
+  .hd-ic{font-size:17px;line-height:1}
+  .hd-date{font-size:14.5px;font-weight:800;letter-spacing:-.01em;color:#FFFFFF;white-space:nowrap}
+  .hd-today{
+    flex:none;font-family:"Black Han Sans",sans-serif;font-weight:400;
+    font-size:12.5px;line-height:1.15;color:#3A2406;
+    background:linear-gradient(180deg,#FDE68A,#FBBF24);
+    border-radius:999px;padding:4px 10px 3px;
+  }
+
+  /* ============ SECTION ============ */
+  .sec{margin-top:26px}
+  .sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 12px}
+  .sec-title{
+    font-family:"Do Hyeon","Jua",sans-serif;font-weight:400;
+    font-size:27px;line-height:1.2;letter-spacing:-.01em;color:var(--ink);
+  }
+  .sec-pill{
+    flex:none;font-size:12.5px;font-weight:800;line-height:1.35;letter-spacing:-.01em;
+    color:var(--blue-deep);background:var(--blue-soft);
+    border-radius:999px;padding:5px 11px;white-space:nowrap;
+  }
+  .sec-pill.full{color:var(--mint-deep);background:var(--mint-soft)}
+
+  /* ============ TODAY ============ */
+  .today-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+  @media (min-width:820px){
+    .sec{margin-top:34px}
+    .sec-title{font-size:31px}
+    .today-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .slot-card.p1{grid-column:1/-1}
+    .weekend-card{grid-column:1/-1}
+  }
+
+  .slot-card{
+    position:relative;overflow:hidden;min-width:0;
+    background:var(--paper);
+    border:1.5px solid var(--line);
+    border-radius:26px;
+    box-shadow:var(--shadow);
+    transition:border-color .25s ease, box-shadow .25s ease, background .25s ease;
+  }
+  .slot-card.is-done{
+    border-color:var(--mint-line);
+    background:var(--done-grad);
+    box-shadow:0 14px 32px rgba(4,120,87,.14);
+  }
+  .slot-ribbon{
+    display:flex;align-items:center;gap:11px;
+    padding:12px 14px;
+    background:linear-gradient(135deg,var(--sky-soft) 0%,var(--paper-2) 100%);
+    border-bottom:1.5px dashed var(--line-2);
+  }
+  .slot-card.is-done .slot-ribbon{background:var(--done-ribbon);border-bottom-color:var(--mint-line)}
+  .slot-card.p1 .slot-ribbon{background:linear-gradient(135deg,var(--gold-soft) 0%,var(--paper-2) 100%);border-bottom-color:var(--gold-line)}
+  .slot-num{
+    flex:none;width:46px;height:46px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Do Hyeon","Jua",sans-serif;font-size:27px;line-height:1;
+    color:#fff;padding-top:2px;
+    background:linear-gradient(180deg,#4C91FF 0%,#2563EB 100%);
+    box-shadow:0 6px 14px rgba(37,99,235,.28);
+  }
+  .slot-card.p1 .slot-num{
+    background:linear-gradient(180deg,#FCD34D 0%,#F59E0B 100%);
+    color:#3A2406;box-shadow:0 6px 14px rgba(245,158,11,.30);
+  }
+  .slot-card.is-done .slot-num{
+    background:linear-gradient(180deg,#34D399 0%,#059669 100%);
+    color:#fff;box-shadow:0 6px 14px rgba(5,150,105,.30);
+  }
+  .slot-ribbon-txt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;gap:1px}
+  .slot-when{font-size:12.5px;font-weight:800;letter-spacing:.01em;color:var(--sky-deep)}
+  .slot-card.p1 .slot-when{color:var(--gold-deep)}
+  .slot-card.is-done .slot-when{color:var(--mint-deep)}
+  .slot-name{
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;
+    font-size:19px;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .slot-card.p1 .slot-name{font-size:18px;line-height:1.3}
+  .slot-time{
+    flex:none;font-size:14px;font-weight:800;line-height:1.2;white-space:nowrap;
+    color:var(--gold-deep);background:var(--gold-soft);
+    border:1.5px solid var(--gold-line);border-radius:999px;padding:5px 11px;
+  }
+  .slot-card.is-done .slot-time{display:none}
+
+  .stamp{
+    display:none;flex:none;white-space:nowrap;
+    font-family:"Do Hyeon",sans-serif;font-weight:400;font-size:15.5px;line-height:1;letter-spacing:.01em;
+    color:var(--mint-deep);background:var(--mint-soft);
+    border:2.5px solid currentColor;border-radius:10px;
+    padding:7px 10px 6px;
+    transform:rotate(-6deg);
+    box-shadow:inset 0 0 0 1.5px var(--paper);
+  }
+  .slot-card.is-done .stamp{display:inline-block;opacity:1;transform:rotate(-6deg)}
+
+  .slot-body{padding:15px 16px 16px;display:flex;flex-direction:column;min-width:0}
+  .slot-tags{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .subj-chip{
+    display:inline-flex;align-items:center;white-space:nowrap;
+    font-size:12.5px;font-weight:800;line-height:1.3;letter-spacing:-.01em;
+    border-radius:999px;padding:4px 10px;
+  }
+  .subj-chip.kor{background:var(--chip-kor-bg);color:var(--chip-kor-fg)}
+  .subj-chip.math{background:var(--chip-math-bg);color:var(--chip-math-fg)}
+  .subj-chip.mix{background:var(--chip-mix-bg);color:var(--chip-mix-fg)}
+  .subj-chip.soc{background:var(--chip-soc-bg);color:var(--chip-soc-fg)}
+  .subj-chip.done{background:var(--mint-soft);color:var(--mint-deep)}
+  .slot-track{font-size:13px;font-weight:800;letter-spacing:-.01em;color:var(--muted)}
+  .slot-title{
+    margin-top:8px;
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;
+    font-size:clamp(22px,6.2vw,26px);line-height:1.28;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .slot-meta{
+    margin-top:7px;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;
+    font-size:14px;font-weight:600;letter-spacing:-.01em;color:var(--ink-soft);
+  }
+  .meta-dot{color:var(--muted)}
+  .meta-count{font-size:15.5px;font-weight:800;letter-spacing:.01em;color:var(--blue-deep)}
+  .slot-card.is-done .meta-count{color:var(--mint-deep)}
+  .slot-meta.no-count .meta-dot{display:none}
+  .slot-link{margin-top:13px;min-width:0}
+  .slot-link:empty{display:none}
+
+  /* EBS anchors (static in file, moved by JS) */
+  .eg{
+    text-decoration:none;font-weight:800;
+    display:inline-flex;align-items:center;gap:7px;
+    color:var(--blue-deep);background:var(--paper);
+    border:1.5px solid var(--line-2);border-radius:14px;
+    transition:transform .08s ease, background .15s ease;
+  }
+  .eg:active{transform:translateY(1px);background:var(--blue-soft)}
+  .eg-arrow{font-size:1.05em;line-height:1}
+  .eg-play{
+    display:inline-flex;align-items:center;justify-content:center;flex:none;
+    border-radius:50%;color:#fff;
+    background:linear-gradient(180deg,#4C91FF,#2563EB);
+  }
+  .eg.big{
+    display:flex;width:100%;min-height:52px;padding:0 15px;gap:11px;
+    border-radius:16px;border-color:var(--line-2);
+    background:var(--sky-soft);color:var(--sky-deep);
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:18px;letter-spacing:-.01em;
+  }
+  .eg.big:active{background:var(--blue-soft)}
+  .eg.big .eg-play{width:30px;height:30px;font-size:12px;padding-left:2px}
+  .eg.big .eg-arrow{margin-left:auto;font-size:19px;font-weight:800}
+  .eg.sm{min-height:44px;padding:0 13px;gap:6px;font-size:14px;border-radius:13px}
+
+  .done-btn{
+    margin-top:13px;width:100%;min-height:56px;
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:18px;border:2px solid transparent;
+    background:var(--btn-grad);color:#fff;
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:21px;letter-spacing:-.01em;
+    box-shadow:var(--btn-shadow);
+    transition:transform .08s ease, box-shadow .08s ease, background .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .done-btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--btn-edge), 0 4px 10px rgba(37,99,235,.22)}
+  .done-btn[aria-pressed="true"]{
+    background:var(--mint-soft);color:var(--mint-deep);border-color:var(--mint);
+    box-shadow:0 3px 0 var(--mint-line), 0 8px 18px rgba(4,120,87,.16);
+  }
+  .done-btn[aria-pressed="true"]:active{transform:translateY(3px);box-shadow:0 1px 0 var(--mint-line)}
+  .slot-note{
+    margin-top:10px;text-align:center;
+    font-size:13.5px;font-weight:700;line-height:1.45;letter-spacing:-.01em;
+    color:var(--sky-deep);word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .slot-card.is-done .slot-note{color:var(--mint-deep)}
+
+  /* p1 아침 미션 */
+  .p1-lead{
+    font-family:"Do Hyeon","Jua",sans-serif;font-weight:400;
+    font-size:26px;line-height:1.2;letter-spacing:-.01em;color:var(--ink);
+  }
+  .mission-list{margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .mission-list li{
+    display:flex;align-items:center;gap:7px;min-width:0;min-height:44px;
+    padding:7px 9px;border-radius:14px;
+    background:var(--paper-2);border:1.5px solid var(--line);
+    font-size:13.5px;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .mission-list li.wide{grid-column:1/-1}
+  @media (min-width:820px){
+    .mission-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .mission-list li.wide{grid-column:auto}
+  }
+  .mission-list .mi{flex:none;font-size:16px;line-height:1}
+  .p1-note{margin-top:12px;font-size:13px;font-weight:600;line-height:1.5;color:var(--muted);word-break:keep-all}
+
+  /* weekend */
+  .weekend-card{
+    background:linear-gradient(135deg,var(--gold-soft) 0%,var(--sky-soft) 100%);
+    border:1.5px solid var(--gold-line);border-radius:26px;
+    padding:28px 18px;text-align:center;box-shadow:var(--shadow-sm);
+  }
+  .wk-balloon{display:inline-block;font-size:48px;line-height:1;animation:floaty 2.8s ease-in-out infinite}
+  .wk-title{margin-top:10px;font-family:"Do Hyeon","Jua",sans-serif;font-weight:400;font-size:27px;line-height:1.25;color:var(--ink)}
+  .wk-sub{margin-top:6px;font-size:16.5px;font-weight:700;line-height:1.5;color:var(--ink-soft);word-break:keep-all}
+  .wk-more{margin-top:10px;font-size:13.5px;font-weight:700;color:var(--muted)}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+  /* celebration */
+  .spark{
+    position:absolute;left:50%;top:44%;width:9px;height:9px;border-radius:50%;
+    pointer-events:none;z-index:5;
+    animation:sparkFly .8s cubic-bezier(.15,.7,.3,1) forwards;
+  }
+  @keyframes sparkFly{
+    0%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+    100%{opacity:0;transform:translate(calc(-50% + var(--dx,0px)),calc(-50% + var(--dy,0px))) scale(.3)}
+  }
+  @keyframes stampIn{
+    0%{opacity:0;transform:rotate(-18deg) scale(2.2)}
+    60%{opacity:1;transform:rotate(-4deg) scale(.94)}
+    100%{opacity:1;transform:rotate(-6deg) scale(1)}
+  }
+  @keyframes btnPop{0%{transform:scale(.97)}55%{transform:scale(1.025)}100%{transform:scale(1)}}
+  .slot-card.just-done .stamp{animation:stampIn .5s cubic-bezier(.2,1.25,.4,1) both}
+  .slot-card.just-done .done-btn{animation:btnPop .45s ease}
+
+  /* ============ TIMETABLE ============ */
+  .tt-card{
+    background:var(--paper);border:1.5px solid var(--line);border-radius:26px;
+    padding:13px;box-shadow:var(--shadow);
+  }
+  .tt-morning{
+    display:flex;align-items:center;gap:12px;
+    padding:12px 14px;border-radius:18px;margin-bottom:12px;
+    background:linear-gradient(135deg,#173A6B 0%,#0E2246 100%);color:#fff;
+  }
+  .tt-m-ic{flex:none;font-size:26px;line-height:1}
+  .tt-m-txt{min-width:0;display:flex;flex-direction:column;gap:1px}
+  .tt-m-k{font-size:12px;font-weight:800;letter-spacing:.04em;color:#7DD3FC}
+  .tt-m-v{font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:19px;line-height:1.25;color:#fff;word-break:keep-all;overflow-wrap:anywhere}
+  .tt-head,.tt-row{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .tt-head{padding:0 0 6px}
+  .tt-head span{font-size:12px;font-weight:800;line-height:1.3;letter-spacing:-.01em;color:var(--muted);padding-left:2px}
+  .tt-row{
+    padding:8px;border-radius:18px;
+    background:var(--paper-2);border:1.5px solid var(--line);
+    margin-top:8px;
+  }
+  .tt-row.is-today{
+    background:var(--sky-soft);border-color:var(--sky);
+    box-shadow:0 6px 16px rgba(56,189,248,.18);
+  }
+  .tt-day{
+    display:flex;align-items:center;justify-content:center;
+    border-radius:13px;background:var(--paper);border:1.5px solid var(--line);
+    font-family:"Do Hyeon","Jua",sans-serif;font-size:23px;line-height:1;color:var(--ink-soft);
+    padding-top:2px;
+  }
+  .tt-row.is-today .tt-day{
+    background:linear-gradient(180deg,#4C91FF,#2563EB);border-color:#2563EB;color:#fff;
+    box-shadow:0 4px 10px rgba(37,99,235,.30);
+  }
+  .tt-cell{
+    display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;
+    padding:8px 9px;border-radius:13px;
+    background:var(--paper);border:1.5px solid var(--line);
+  }
+  .tt-cell b{
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;
+    font-size:16.5px;line-height:1.22;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .tt-cell small{
+    font-size:12px;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--muted);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .tt-cell.is-done{border-color:var(--mint-line);background:var(--mint-soft)}
+  .tt-cell.is-done b,.tt-cell.is-done small{color:var(--mint-deep)}
+  .tt-notes{
+    margin-top:12px;padding:11px 13px;border-radius:16px;
+    background:var(--paper-2);border:1.5px dashed var(--line-2);
+    display:flex;flex-direction:column;gap:5px;
+  }
+  .tt-notes p{font-size:13px;font-weight:600;line-height:1.5;color:var(--ink-soft);word-break:keep-all}
+  .tt-notes b{font-weight:800;color:var(--ink)}
+
+  /* ============ COURSES ============ */
+  .course-list{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+  @media (min-width:820px){ .course-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px} }
+  .course-card{
+    display:flex;flex-direction:column;gap:8px;min-width:0;
+    background:var(--paper);border:1.5px solid var(--line);border-radius:22px;
+    padding:15px 16px 14px;box-shadow:var(--shadow-sm);
+  }
+  .course-card.is-complete{border-color:var(--mint-line)}
+  .cc-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .cc-short{font-size:13px;font-weight:800;letter-spacing:-.01em;color:var(--muted)}
+  .cc-flag{
+    font-size:11.5px;font-weight:800;line-height:1.35;white-space:nowrap;
+    border-radius:999px;padding:3px 9px;
+  }
+  .cc-flag.gold{background:var(--gold-soft);color:var(--gold-deep);border:1px solid var(--gold-line)}
+  .cc-state{
+    margin-left:auto;font-size:12.5px;font-weight:800;line-height:1.3;white-space:nowrap;
+    color:var(--blue-deep);background:var(--blue-soft);border-radius:999px;padding:4px 10px;
+  }
+  .course-card.is-complete .cc-state{background:var(--mint-soft);color:var(--mint-deep)}
+  .cc-title{
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;
+    font-size:21.5px;line-height:1.28;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .cc-info{font-size:13.5px;font-weight:600;line-height:1.5;letter-spacing:-.01em;color:var(--ink-soft);word-break:keep-all;overflow-wrap:anywhere}
+  .cc-bonus-note{font-size:13px;font-weight:700;line-height:1.45;color:var(--gold-deep);word-break:keep-all}
+  .cc-prog{display:flex;align-items:center;gap:10px;margin-top:2px}
+  .cc-bar{flex:1;min-width:0;height:14px;border-radius:999px;background:var(--blue-soft);overflow:hidden}
+  .cc-bar i{
+    display:block;height:100%;width:0%;border-radius:999px;
+    background:linear-gradient(90deg,#38BDF8 0%,#2563EB 100%);
+    transition:width .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .course-card.is-complete .cc-bar i{background:linear-gradient(90deg,#34D399 0%,#059669 100%)}
+  .cc-count{flex:none;font-size:15px;font-weight:800;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+  .cc-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:3px}
+
+  /* ============ HERO QUIZ ENTRY ============ */
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+  .hero-actions .hero-datebar{margin-top:0}
+  .hero-quiz-btn{
+    display:inline-flex;align-items:center;gap:8px;max-width:100%;min-height:44px;
+    padding:7px 14px 7px 12px;border-radius:999px;
+    background:linear-gradient(180deg,#FDE68A 0%,#FBBF24 100%);
+    color:#3A2406;font-weight:800;font-size:14.5px;letter-spacing:-.01em;
+    box-shadow:0 5px 14px rgba(245,158,11,.30), inset 0 1px 0 rgba(255,255,255,.5);
+    transition:transform .08s ease, filter .15s ease;
+  }
+  .hero-quiz-btn:active{transform:translateY(1px);filter:brightness(.97)}
+  .hq-ic{flex:none;font-size:17px;line-height:1}
+  .hq-txt{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hq-go{flex:none;font-weight:800;line-height:1}
+
+  /* ============ 📝 복습 퀴즈 ============ */
+  #quizSec{scroll-margin-top:12px}
+  .quiz-lead{
+    margin:0 3px 12px;font-size:14px;font-weight:600;line-height:1.55;letter-spacing:-.01em;
+    color:var(--ink-soft);word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .quiz-lead b{font-weight:800;color:var(--ink)}
+
+  .quiz-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+  .quiz-chip{
+    display:flex;flex-direction:column;align-items:stretch;gap:5px;min-width:0;
+    padding:11px 13px 12px;border-radius:18px;text-align:left;
+    background:var(--paper);border:1.5px solid var(--line);box-shadow:var(--shadow-sm);
+    transition:border-color .15s ease, background .15s ease, box-shadow .15s ease, transform .08s ease;
+  }
+  .quiz-chip:active{transform:translateY(1px)}
+  .quiz-chip[aria-pressed="true"]{
+    border-color:var(--blue);background:var(--blue-soft);
+    box-shadow:0 0 0 1.5px var(--blue) inset, 0 8px 18px rgba(37,99,235,.16);
+  }
+  .qc-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+  .qc-label{font-size:13px;font-weight:800;letter-spacing:-.01em;color:var(--ink-soft);word-break:keep-all}
+  .qc-badge{
+    margin-left:auto;flex:none;font-size:12px;font-weight:800;line-height:1.3;white-space:nowrap;
+    border-radius:999px;padding:3px 9px;color:var(--mint-deep);background:var(--mint-soft);
+  }
+  .qc-badge.none{color:var(--muted);background:var(--paper-2);border:1px solid var(--line)}
+  .qc-badge.perfect{color:#3A2406;background:linear-gradient(180deg,#FDE68A,#FBBF24)}
+  .qc-title{
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;
+    font-size:17px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .quiz-chip[aria-pressed="true"] .qc-title{color:var(--blue-deep)}
+
+  .quiz-empty{
+    padding:20px 16px;border-radius:22px;text-align:center;
+    background:var(--paper);border:1.5px dashed var(--line-2);
+    font-size:15px;font-weight:700;line-height:1.55;color:var(--muted);word-break:keep-all;
+  }
+  .quiz-empty b{color:var(--ink-soft);font-weight:800}
+
+  .quiz-card{
+    margin-top:14px;scroll-margin-top:12px;min-width:0;
+    display:flex;flex-direction:column;gap:13px;
+    background:var(--paper);border:1.5px solid var(--line);border-radius:26px;
+    padding:15px 14px 14px;box-shadow:var(--shadow);
+  }
+  .q-head{display:flex;flex-direction:column;gap:5px;min-width:0}
+  .q-tags{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+  .q-label{font-size:13px;font-weight:800;letter-spacing:-.01em;color:var(--ink-soft)}
+  .q-meta{margin-left:auto;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+  .q-title{
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;
+    font-size:clamp(21px,6vw,25px);line-height:1.28;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .q-last{font-size:13px;font-weight:700;line-height:1.45;color:var(--mint-deep);word-break:keep-all}
+
+  .q-progress{display:flex;align-items:center;gap:10px}
+  .q-bar{flex:1;min-width:0;height:12px;border-radius:999px;background:var(--blue-soft);overflow:hidden}
+  .q-bar i{
+    display:block;height:100%;width:0%;border-radius:999px;
+    background:linear-gradient(90deg,#38BDF8 0%,#2563EB 100%);
+    transition:width .3s cubic-bezier(.2,.8,.2,1);
+  }
+  .q-bar.is-full i{background:linear-gradient(90deg,#34D399 0%,#059669 100%)}
+  .q-progress-txt{flex:none;font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:var(--blue-deep);white-space:nowrap}
+
+  .q-result{
+    scroll-margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    padding:14px 14px;border-radius:20px;
+    background:linear-gradient(135deg,var(--gold-soft) 0%,var(--sky-soft) 100%);
+    border:2px solid var(--gold-line);
+  }
+  .q-result.is-great{
+    background:linear-gradient(135deg,var(--mint-soft) 0%,var(--sky-soft) 100%);
+    border-color:var(--mint-line);
+  }
+  .q-result-ico{flex:none;font-size:40px;line-height:1}
+  .q-result-txt{flex:1;min-width:150px}
+  .q-score{
+    font-family:"Do Hyeon","Jua",sans-serif;font-weight:400;
+    font-size:34px;line-height:1.15;letter-spacing:-.01em;color:var(--ink);
+  }
+  .q-msg{margin-top:2px;font-size:14.5px;font-weight:700;line-height:1.45;color:var(--ink-soft);word-break:keep-all}
+  .q-retry{
+    flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    min-height:44px;padding:0 14px;border-radius:14px;
+    border:1.5px solid var(--mint);background:var(--paper);color:var(--mint-deep);
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:17px;letter-spacing:-.01em;
+    transition:transform .08s ease, background .15s ease;
+  }
+  .q-retry:active{transform:translateY(1px);background:var(--mint-soft)}
+
+  .q-list{display:flex;flex-direction:column;gap:12px}
+  .q-item{
+    display:flex;flex-direction:column;gap:9px;min-width:0;
+    padding:13px 12px 12px;border-radius:18px;
+    background:var(--paper-2);border:1.5px solid var(--line);
+  }
+  .q-head-row{display:flex;align-items:flex-start;gap:9px;min-width:0}
+  .q-num{
+    flex:none;min-width:42px;text-align:center;
+    font-family:"Do Hyeon","Jua",sans-serif;font-weight:400;font-size:17px;line-height:1;
+    color:var(--blue-deep);background:var(--blue-soft);border-radius:10px;padding:5px 9px 4px;
+  }
+  .q-item.is-correct .q-num{background:var(--mint-deep);color:var(--on-strong)}
+  .q-item.is-wrong .q-num{background:var(--bad);color:var(--on-bad)}
+  .q-text{
+    flex:1;min-width:0;padding-top:1px;
+    font-size:16px;font-weight:700;line-height:1.5;letter-spacing:-.01em;color:var(--ink);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+
+  .q-choices{display:flex;flex-direction:column;gap:7px}
+  .q-choice{
+    display:flex;align-items:center;gap:9px;width:100%;min-height:48px;
+    padding:9px 11px;border-radius:14px;text-align:left;
+    background:var(--paper);border:1.5px solid var(--line);
+    font-size:15.5px;font-weight:600;line-height:1.45;letter-spacing:-.01em;color:var(--ink);
+    transition:border-color .12s ease, background .12s ease, transform .08s ease;
+  }
+  .q-choice:active{transform:translateY(1px)}
+  .q-choice:disabled{cursor:default}
+  .q-choice:disabled:active{transform:none}
+  .q-mark{
+    flex:none;width:24px;text-align:center;font-size:20px;line-height:1;color:var(--muted);
+    transition:color .12s ease;
+  }
+  .q-choice-txt{flex:1;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
+  .q-tag{
+    flex:none;display:none;font-size:12px;font-weight:800;line-height:1.3;white-space:nowrap;
+    border-radius:999px;padding:3px 8px;background:var(--paper);
+  }
+  .q-choice[aria-pressed="true"]{
+    border-color:var(--blue);background:var(--blue-soft);
+    box-shadow:inset 0 0 0 1.5px var(--blue);
+  }
+  .q-choice[aria-pressed="true"] .q-mark{color:var(--blue-deep)}
+  /* 채점 후 */
+  .q-choice.is-correct{border-color:var(--mint-deep);background:var(--mint-soft);box-shadow:inset 0 0 0 1.5px var(--mint-deep)}
+  .q-choice.is-correct .q-mark{color:var(--mint-deep)}
+  .q-choice.is-correct .q-tag{display:inline-block;color:var(--mint-deep);border:1px solid var(--mint-line)}
+  .q-choice.is-wrong{border-color:var(--bad);background:var(--bad-soft);box-shadow:inset 0 0 0 1.5px var(--bad)}
+  .q-choice.is-wrong .q-mark{color:var(--bad-deep)}
+  .q-choice.is-wrong .q-tag{display:inline-block;color:var(--bad-deep);border:1px solid var(--bad-line)}
+  .q-choice.is-dim{background:var(--paper-2);border-color:var(--line)}
+  .q-choice.is-dim .q-choice-txt{color:var(--muted)}
+
+  .q-explain{
+    display:flex;align-items:flex-start;gap:7px;
+    padding:10px 12px;border-radius:13px;
+    background:var(--gold-soft);border:1.5px solid var(--gold-line);
+  }
+  .q-explain-k{flex:none;font-size:13px;font-weight:800;line-height:1.6;color:var(--gold-deep);white-space:nowrap}
+  .q-explain-t{
+    flex:1;min-width:0;font-size:14px;font-weight:600;line-height:1.55;letter-spacing:-.01em;
+    color:var(--gold-deep);word-break:keep-all;overflow-wrap:anywhere;
+  }
+
+  .q-actions{display:flex;flex-direction:column;gap:9px}
+  .q-hint{text-align:center;font-size:13.5px;font-weight:700;line-height:1.45;color:var(--muted);word-break:keep-all}
+  .q-submit{
+    width:100%;min-height:56px;display:flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:18px;border:2px solid transparent;background:var(--btn-grad);color:#fff;
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:21px;letter-spacing:-.01em;
+    box-shadow:var(--btn-shadow);
+    transition:transform .08s ease, box-shadow .08s ease, background .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .q-submit:active{transform:translateY(3px);box-shadow:0 2px 0 var(--btn-edge), 0 4px 10px rgba(37,99,235,.22)}
+  .q-submit:disabled{
+    background:var(--paper-2);color:var(--muted);border:2px dashed var(--line-2);box-shadow:none;cursor:default;
+  }
+  .q-submit:disabled:active{transform:none}
+  .q-retry-big{
+    width:100%;min-height:56px;display:flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:18px;border:2px solid var(--mint);background:var(--mint-soft);color:var(--mint-deep);
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:21px;letter-spacing:-.01em;
+    box-shadow:0 4px 0 var(--mint-line);
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .q-retry-big:active{transform:translateY(3px);box-shadow:0 1px 0 var(--mint-line)}
+
+  .quiz-req{
+    margin-top:14px;padding:16px 14px 15px;border-radius:24px;scroll-margin-top:14px;
+    display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;
+    background:linear-gradient(135deg,var(--gold-soft) 0%,var(--paper) 64%);
+    border:1.5px solid var(--gold-line);box-shadow:var(--shadow-sm);
+  }
+  .qr-lead{font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:20px;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
+  .qr-btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:440px;min-height:54px;
+    padding:10px 16px;border-radius:18px;text-decoration:none;
+    background:linear-gradient(180deg,#FDE68A 0%,#FBBF24 100%);
+    color:#3A2406;border:2px solid #E0A212;
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:20px;line-height:1.25;letter-spacing:-.01em;
+    box-shadow:0 4px 0 #C98406, 0 10px 20px rgba(245,158,11,.22);
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .qr-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #C98406}
+  .qr-note{font-size:13.5px;font-weight:700;line-height:1.5;color:var(--gold-deep);word-break:keep-all}
+  .quiz-req.is-flash{animation:quizFlash 1.2s ease}
+  @keyframes quizFlash{
+    0%,100%{box-shadow:var(--shadow-sm)}
+    30%{box-shadow:0 0 0 5px rgba(245,158,11,.45), 0 12px 26px rgba(245,158,11,.28)}
+  }
+
+  /* 오늘 강의 카드 안의 복습 퀴즈 버튼 */
+  .slot-quiz-btn{
+    margin-top:12px;width:100%;min-height:54px;
+    display:flex;align-items:center;gap:10px;padding:8px 13px;border-radius:16px;text-align:left;
+    background:var(--gold-soft);border:1.5px solid var(--gold-line);
+    transition:transform .08s ease, background .15s ease, border-color .15s ease;
+  }
+  .slot-quiz-btn:active{transform:translateY(1px);background:var(--blue-soft);border-color:var(--line-2)}
+  .sqb-ic{flex:none;font-size:20px;line-height:1}
+  .sqb-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;line-height:1.25}
+  .sqb-main{
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:18px;
+    letter-spacing:-.01em;color:var(--ink);
+  }
+  .sqb-sub{
+    font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--gold-deep);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .sqb-go{flex:none;font-size:18px;font-weight:800;line-height:1;color:var(--gold-deep)}
+
+  /* ============ ☁️ 실시간 동기화 ============ */
+  #syncSec{scroll-margin-top:12px}
+  .sync-card{
+    display:flex;flex-direction:column;gap:11px;min-width:0;
+    background:var(--paper);border:1.5px solid var(--line);border-radius:24px;
+    padding:15px 14px 14px;box-shadow:var(--shadow);
+  }
+  .sync-lead{
+    margin:0 1px;font-size:14px;font-weight:600;line-height:1.55;letter-spacing:-.01em;
+    color:var(--ink-soft);word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .sync-lead b{font-weight:800;color:var(--ink)}
+  .sec-pill.sync-pill{display:inline-flex;align-items:center;gap:6px}
+  .sec-pill.sync-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+  .sec-pill.sync-pill[data-sync="off"]{color:var(--muted);background:var(--paper-2);border:1px solid var(--line)}
+  .sec-pill.sync-pill[data-sync="busy"]{color:var(--blue-deep);background:var(--blue-soft)}
+  .sec-pill.sync-pill[data-sync="on"]{color:var(--mint-deep);background:var(--mint-soft)}
+  .sec-pill.sync-pill[data-sync="err"]{color:var(--bad-deep);background:var(--bad-soft)}
+  .sync-row{display:flex;gap:8px;align-items:stretch;min-width:0}
+  .sync-input{
+    flex:1;min-width:0;min-height:48px;padding:0 13px;border-radius:14px;
+    border:1.5px solid var(--line-2);background:var(--paper-2);color:var(--ink);
+    font:inherit;font-size:16px;font-weight:700;letter-spacing:-.01em;
+  }
+  .sync-input::placeholder{color:var(--muted);font-weight:600;opacity:1}
+  .sync-input:focus{outline:3px solid var(--sky);outline-offset:1px;border-color:var(--sky)}
+  .sync-save{
+    flex:none;min-height:48px;padding:0 15px;border-radius:14px;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;
+    background:var(--btn-grad);color:#fff;border:2px solid transparent;
+    font-family:"Jua","Pretendard",sans-serif;font-weight:400;font-size:18px;letter-spacing:-.01em;
+    box-shadow:0 4px 0 var(--btn-edge), 0 8px 16px rgba(37,99,235,.20);
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .sync-save:active{transform:translateY(3px);box-shadow:0 1px 0 var(--btn-edge)}
+  .sync-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .sync-btn{
+    min-height:48px;min-width:0;padding:8px 10px;border-radius:14px;
+    display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;
+    background:var(--paper-2);border:1.5px solid var(--line-2);color:var(--ink);
+    font-size:14.5px;font-weight:800;line-height:1.3;letter-spacing:-.01em;word-break:keep-all;
+    transition:transform .08s ease, background .15s ease, border-color .15s ease;
+  }
+  .sync-btn:active{transform:translateY(1px);background:var(--blue-soft)}
+  .sync-btn.primary{background:var(--sky-soft);border-color:var(--sky);color:var(--sky-deep)}
+  .sync-status{
+    display:flex;align-items:flex-start;gap:7px;
+    padding:10px 12px;border-radius:13px;
+    background:var(--paper-2);border:1.5px dashed var(--line-2);
+    font-size:13.5px;font-weight:700;line-height:1.5;letter-spacing:-.01em;
+    color:var(--ink-soft);word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .sync-status[data-tone="ok"]{background:var(--mint-soft);border-color:var(--mint-line);border-style:solid;color:var(--mint-deep)}
+  .sync-status[data-tone="err"]{background:var(--bad-soft);border-color:var(--bad-line);border-style:solid;color:var(--bad-deep)}
+  .sync-status[data-tone="warn"]{background:var(--gold-soft);border-color:var(--gold-line);border-style:solid;color:var(--gold-deep)}
+
+  /* footer */
+  .foot{margin:26px 6px 0;text-align:center}
+  .foot p{font-size:13px;font-weight:600;line-height:1.6;color:var(--muted);word-break:keep-all}
+  .foot b{font-weight:800;color:var(--ink-soft)}
+  .foot .foot-sub{margin-top:6px;font-size:12.5px}
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important}
+    .spark{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <p class="kicker">HOME SCHOOL · 4-2 REVIEW</p>
+    <h1 class="hero-title">
+      <span class="ht-line ht-1">겨울방학</span>
+      <span class="ht-line ht-2">학원 대체 강의</span>
+    </h1>
+    <p class="hero-sub">시호의 4학년 2학기 복습 · EBS 초등</p>
+    <div class="hero-actions">
+      <div class="hero-datebar">
+        <span class="hd-ic" aria-hidden="true">📅</span>
+        <span class="hd-date" id="todayDate">2026년 12월 22일 화요일</span>
+        <span class="hd-today">오늘</span>
+      </div>
+      <button class="hero-quiz-btn" id="heroQuizBtn" type="button">
+        <span class="hq-ic" aria-hidden="true">📝</span>
+        <span class="hq-txt" id="heroQuizTxt">복습 퀴즈</span>
+        <span class="hq-go" aria-hidden="true">↓</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= TODAY ================= -->
+    <section class="sec" id="todaySec" aria-labelledby="todayH">
+      <div class="sec-head">
+        <h2 class="sec-title" id="todayH">오늘의 3교시</h2>
+        <span class="sec-pill" id="todayProgress">오늘 0 / 2교시</span>
+      </div>
+
+      <div class="today-grid">
+
+        <!-- 아침 1교시: 안내만 (체크 없음) -->
+        <article class="slot-card p1" id="slotP1" aria-labelledby="p1Name">
+          <div class="slot-ribbon">
+            <span class="slot-num" aria-hidden="true">1</span>
+            <div class="slot-ribbon-txt">
+              <span class="slot-when">🌅 아침 1교시 · 매일</span>
+              <span class="slot-name" id="p1Name">겨울방학 미션 (어벤져스 보드)</span>
+            </div>
+          </div>
+          <div class="slot-body">
+            <p class="p1-lead">아침에 끝내요!</p>
+            <ul class="mission-list" aria-label="겨울방학 미션 목록">
+              <li><span class="mi" aria-hidden="true">🔢</span>기적의 계산법 1장</li>
+              <li><span class="mi" aria-hidden="true">📰</span>오늘의 키즈 신문 1장</li>
+              <li><span class="mi" aria-hidden="true">🎧</span>라즈키즈 1권</li>
+              <li><span class="mi" aria-hidden="true">📚</span>리딩게이트 2권</li>
+              <li><span class="mi" aria-hidden="true">✍️</span>오늘의 필사</li>
+              <li><span class="mi" aria-hidden="true">📖</span>오늘의 독서</li>
+              <li><span class="mi" aria-hidden="true">💻</span>오늘의 홈런 하기</li>
+              <li class="wide"><span class="mi" aria-hidden="true">🏛️</span>덩이랑 쾡이랑 한국사 1편</li>
+            </ul>
+            <p class="p1-note">겨울방학 미션은 「시호의 겨울방학을 부탁해!」 어벤져스 보드에서 직접 체크해요.</p>
+          </div>
+        </article>
+
+        <!-- 주말 안내 -->
+        <article class="weekend-card" id="weekendCard" hidden>
+          <span class="wk-balloon" aria-hidden="true">🎈</span>
+          <p class="wk-title">오늘은 주말이에요.</p>
+          <p class="wk-sub">아침 미션만 하고 푹 쉬어요 🎈</p>
+          <p class="wk-more">월요일에 다시 만나요!</p>
+        </article>
+
+        <!-- 점심 후 2교시 (30분) -->
+        <article class="slot-card" id="slotP2" data-slot="p2" aria-labelledby="p2Title">
+          <div class="slot-ribbon">
+            <span class="slot-num" aria-hidden="true">2</span>
+            <div class="slot-ribbon-txt">
+              <span class="slot-when">🍱 점심 후</span>
+              <span class="slot-name">2교시</span>
+            </div>
+            <span class="slot-time" id="p2Time">30분</span>
+            <span class="stamp" id="p2Stamp" aria-hidden="true">오늘 들었어요!</span>
+          </div>
+          <div class="slot-body">
+            <div class="slot-tags">
+              <span class="subj-chip kor" id="p2Chip">국어</span>
+              <span class="slot-track" id="p2Track">어휘</span>
+            </div>
+            <h3 class="slot-title" id="p2Title">어휘가 문해력이다 초등 4학년 2학기</h3>
+            <p class="slot-meta" id="p2Meta">
+              <span id="p2Teacher">김형기 선생님</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <b class="meta-count" id="p2Count">1강 / 20강</b>
+            </p>
+            <div class="slot-link" id="p2LinkHost"></div>
+            <button class="slot-quiz-btn" id="p2QuizBtn" type="button" hidden>
+              <span class="sqb-ic" aria-hidden="true">📝</span>
+              <span class="sqb-txt">
+                <span class="sqb-main" id="p2QuizMain">복습 퀴즈 풀기</span>
+                <span class="sqb-sub" id="p2QuizSub"></span>
+              </span>
+              <span class="sqb-go" aria-hidden="true">→</span>
+            </button>
+            <button class="done-btn" id="p2Btn" type="button" aria-pressed="false">다 들었어요</button>
+            <p class="slot-note" id="p2Note" hidden></p>
+          </div>
+        </article>
+
+        <!-- 점심 후 3교시 (40분) -->
+        <article class="slot-card" id="slotP3" data-slot="p3" aria-labelledby="p3Title">
+          <div class="slot-ribbon">
+            <span class="slot-num" aria-hidden="true">3</span>
+            <div class="slot-ribbon-txt">
+              <span class="slot-when">🍱 점심 후</span>
+              <span class="slot-name">3교시</span>
+            </div>
+            <span class="slot-time" id="p3Time">40분</span>
+            <span class="stamp" id="p3Stamp" aria-hidden="true">오늘 들었어요!</span>
+          </div>
+          <div class="slot-body">
+            <div class="slot-tags">
+              <span class="subj-chip math" id="p3Chip">수학</span>
+              <span class="slot-track" id="p3Track">만점왕 수학</span>
+            </div>
+            <h3 class="slot-title" id="p3Title">만점왕 수학 4-2</h3>
+            <p class="slot-meta" id="p3Meta">
+              <span id="p3Teacher">조은아 선생님</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <b class="meta-count" id="p3Count">1강 / 55강</b>
+            </p>
+            <div class="slot-link" id="p3LinkHost"></div>
+            <button class="slot-quiz-btn" id="p3QuizBtn" type="button" hidden>
+              <span class="sqb-ic" aria-hidden="true">📝</span>
+              <span class="sqb-txt">
+                <span class="sqb-main" id="p3QuizMain">복습 퀴즈 풀기</span>
+                <span class="sqb-sub" id="p3QuizSub"></span>
+              </span>
+              <span class="sqb-go" aria-hidden="true">→</span>
+            </button>
+            <button class="done-btn" id="p3Btn" type="button" aria-pressed="false">다 들었어요</button>
+            <p class="slot-note" id="p3Note" hidden></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= 📝 복습 퀴즈 ================= -->
+    <section class="sec" id="quizSec" aria-labelledby="quizH">
+      <div class="sec-head">
+        <h2 class="sec-title" id="quizH">📝 복습 퀴즈</h2>
+        <span class="sec-pill" id="quizCountPill">준비 중</span>
+      </div>
+      <p class="quiz-lead">EBS 강의를 듣고 <b>5지선다 10문제</b>로 복습해요. 보기를 고르고 <b>채점하기</b>를 누르면 점수와 해설이 나와요!</p>
+
+      <div class="quiz-chips" id="quizChips" aria-label="복습 퀴즈 고르기"></div>
+
+      <div class="quiz-empty" id="quizEmpty" hidden>
+        아직 만든 복습 퀴즈가 없어요.<br>엄마 폰 피클 앱에서 <b>새 강의 퀴즈</b>를 요청하면 동기화로 여기에도 떠요!
+      </div>
+
+      <article class="quiz-card" id="quizCard" aria-labelledby="qTitle" hidden>
+        <div class="q-head">
+          <div class="q-tags">
+            <span class="subj-chip soc" id="qChip">사회</span>
+            <span class="q-label" id="qLabel"></span>
+            <span class="q-meta" id="qMeta"></span>
+          </div>
+          <h3 class="q-title" id="qTitle"></h3>
+          <p class="q-last" id="qLast" hidden></p>
+        </div>
+
+        <div class="q-progress">
+          <div class="q-bar" id="qBar" aria-hidden="true"><i id="qBarFill"></i></div>
+          <span class="q-progress-txt" id="qProgressTxt">0 / 10 선택함</span>
+        </div>
+
+        <div class="q-result" id="qResult" role="status" hidden>
+          <span class="q-result-ico" id="qResultIco" aria-hidden="true">👏</span>
+          <div class="q-result-txt">
+            <p class="q-score" id="qScoreTxt"></p>
+            <p class="q-msg" id="qScoreMsg"></p>
+          </div>
+          <button class="q-retry" id="qRetryTop" type="button" hidden><span aria-hidden="true">🔄</span> 다시 풀기</button>
+        </div>
+
+        <ol class="q-list" id="qList" aria-label="복습 퀴즈 문제"></ol>
+
+        <div class="q-actions">
+          <p class="q-hint" id="qHint">보기를 하나씩 골라요.</p>
+          <button class="q-submit" id="qSubmit" type="button" disabled>채점하기</button>
+          <button class="q-retry-big" id="qRetryBottom" type="button" hidden><span aria-hidden="true">🔄</span> 다시 풀기</button>
+        </div>
+      </article>
+
+      <div class="quiz-req" id="quizReq">
+        <p class="qr-lead">새 강의를 들었나요?</p>
+        <p class="qr-note">새 강의 퀴즈는 <b>엄마 폰 피클 앱</b>에서 요청하면 동기화로 여기에도 바로 떠요! ☁️</p>
+      </div>
+    </section>
+
+    <!-- ================= TIMETABLE ================= -->
+    <section class="sec" id="timetableSec" aria-labelledby="ttH">
+      <div class="sec-head">
+        <h2 class="sec-title" id="ttH">주간 시간표</h2>
+        <span class="sec-pill">월~금 · 하루 3교시</span>
+      </div>
+      <div class="tt-card">
+        <div class="tt-morning">
+          <span class="tt-m-ic" aria-hidden="true">🌅</span>
+          <div class="tt-m-txt">
+            <span class="tt-m-k">아침 1교시 · 매일</span>
+            <span class="tt-m-v">겨울방학 미션 (어벤져스 보드)</span>
+          </div>
+        </div>
+        <div class="tt-head" aria-hidden="true">
+          <span></span>
+          <span>점심 후 2교시 · 30분</span>
+          <span>점심 후 3교시 · 40분</span>
+        </div>
+        <div class="tt-body" id="ttRows"></div>
+        <div class="tt-notes">
+          <p>💡 월·수·금 2교시는 <b>어휘가 문해력이다</b>예요. 20강을 다 들으면 <b>스토리 한국사</b>로 이어져요.</p>
+          <p>🏛️ 화·목 2교시는 <b>스토리 한국사</b>, 월~금 3교시는 매일 <b>만점왕 수학 4-2</b>예요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COURSES ================= -->
+    <section class="sec" id="coursesSec" aria-labelledby="ccH">
+      <div class="sec-head">
+        <h2 class="sec-title" id="ccH">강의 목록 · 진도</h2>
+        <span class="sec-pill">총 3개 강좌</span>
+      </div>
+
+      <div class="course-list">
+
+        <article class="course-card" id="cc-vocab" data-course="vocab">
+          <div class="cc-top">
+            <span class="subj-chip kor">국어</span>
+            <span class="cc-short">어휘</span>
+            <span class="cc-state" id="ccState-vocab">다음 1강</span>
+          </div>
+          <h3 class="cc-title">어휘가 문해력이다 초등 4학년 2학기</h3>
+          <p class="cc-info">김형기 선생님 · 20강 · 수강기간 365일 · 교재 있음 (2022개정)</p>
+          <div class="cc-prog">
+            <div class="cc-bar" id="ccBar-vocab" role="progressbar" aria-label="어휘가 문해력이다 초등 4학년 2학기 진도" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"><i id="ccFill-vocab"></i></div>
+            <span class="cc-count" id="ccCount-vocab">0 / 20강</span>
+          </div>
+          <div class="cc-links" id="ccLinks-vocab"></div>
+        </article>
+
+
+
+        <article class="course-card" id="cc-math" data-course="math">
+          <div class="cc-top">
+            <span class="subj-chip math">수학</span>
+            <span class="cc-short">만점왕 수학</span>
+            <span class="cc-state" id="ccState-math">다음 1강</span>
+          </div>
+          <h3 class="cc-title">만점왕 수학 4-2</h3>
+          <p class="cc-info">조은아 선생님 · 55강 · 수강기간 365일 · 교재 있음 (2022개정)</p>
+          <div class="cc-prog">
+            <div class="cc-bar" id="ccBar-math" role="progressbar" aria-label="만점왕 수학 4-2 진도" aria-valuemin="0" aria-valuemax="55" aria-valuenow="0"><i id="ccFill-math"></i></div>
+            <span class="cc-count" id="ccCount-math">0 / 55강</span>
+          </div>
+          <div class="cc-links" id="ccLinks-math"></div>
+        </article>
+
+
+
+        <article class="course-card" id="cc-hist" data-course="hist">
+          <div class="cc-top">
+            <span class="subj-chip soc">사회</span>
+            <span class="cc-short">스토리 한국사</span>
+            <span class="cc-state" id="ccState-hist">다음 1강</span>
+          </div>
+          <h3 class="cc-title">초등 스토리 한국사 1·2</h3>
+          <p class="cc-info">김보미·이선희 선생님 · 1편 24강 + 2편 24강 = 48강 · 수강기간 168일 · 교재 없음 (5~6학년)</p>
+          <div class="cc-prog">
+            <div class="cc-bar" id="ccBar-hist" role="progressbar" aria-label="초등 스토리 한국사 1·2 진도" aria-valuemin="0" aria-valuemax="48" aria-valuenow="0"><i id="ccFill-hist"></i></div>
+            <span class="cc-count" id="ccCount-hist">0 / 48강</span>
+          </div>
+          <div class="cc-links" id="ccLinks-hist"></div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+    <!-- ================= ☁️ 실시간 동기화 ================= -->
+    <section class="sec" id="syncSec" aria-labelledby="syncH">
+      <div class="sec-head">
+        <h2 class="sec-title" id="syncH">☁️ 실시간 동기화</h2>
+        <span class="sec-pill sync-pill" id="syncPill" data-sync="off">미연결</span>
+      </div>
+      <div class="sync-card">
+        <p class="sync-lead">폰과 태블릿이 <b>같은 진도·퀴즈 점수</b>를 써요. 가족 동기화 코드를 한 번 넣으면 <b>다 들었어요</b>와 <b>복습 퀴즈</b>가 저절로 맞춰져요.</p>
+        <div class="sync-row">
+          <label class="sr-only" for="syncCode">가족 동기화 코드</label>
+          <input id="syncCode" class="sync-input" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="가족 동기화 코드" maxlength="40" aria-describedby="syncStatus">
+          <button class="sync-save" id="syncSaveBtn" type="button">연결 · 저장</button>
+        </div>
+        <div class="sync-actions">
+          <button class="sync-btn" id="syncPullBtn" type="button"><span aria-hidden="true">⬇️</span> 클라우드 기록 불러오기</button>
+          <button class="sync-btn primary" id="syncPushBtn" type="button"><span aria-hidden="true">⬆️</span> 지금 동기화</button>
+        </div>
+        <p class="sync-status" id="syncStatus" role="status">가족 동기화 코드를 넣고 [연결 · 저장]을 누르면 시작돼요.</p>
+      </div>
+    </section>
+
+  <footer class="foot">
+    <p><b>EBS 초등 앱·primary.ebs.co.kr</b>에서 로그인 후 「학습신청」을 눌러야 전체 강의를 볼 수 있어요.</p>
+    <p class="foot-sub">진도와 퀴즈 점수는 이 기기에 저장되고, 가족 코드를 연결하면 폰·태블릿이 함께 써요.</p>
+  </footer>
+</div>
+
+<!-- =========================================================
+     EBS 강의 바로가기 (정적 앵커)
+     미니앱은 파일에 직접 적힌 순수 <a href="..."> 만 외부 브라우저로 열어 줍니다.
+     스크립트로 만든 a 태그는 열리지 않으므로 여기에 적어 두고,
+     render() 가 오늘 카드(#p2LinkHost / #p3LinkHost)와 강좌 카드(#ccLinks-*)로 옮겨 붙입니다.
+     ========================================================= -->
+<div id="linkStage" hidden>
+  <!-- 오늘 카드용 -->
+  <a id="link-today-vocab" class="eg big" href="https://primary.ebs.co.kr/course/view?courseId=100006263"><span class="eg-play" aria-hidden="true">▶</span><span class="eg-label">EBS에서 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+  <a id="link-today-hist-1" class="eg big" href="https://primary.ebs.co.kr/course/view?courseId=10016271"><span class="eg-play" aria-hidden="true">▶</span><span class="eg-label">EBS에서 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+  <a id="link-today-hist-2" class="eg big" href="https://primary.ebs.co.kr/course/view?courseId=10016272"><span class="eg-play" aria-hidden="true">▶</span><span class="eg-label">EBS에서 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+  <a id="link-today-math" class="eg big" href="https://primary.ebs.co.kr/course/view?courseId=100006221"><span class="eg-play" aria-hidden="true">▶</span><span class="eg-label">EBS에서 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+
+  <!-- 강좌 카드용 -->
+  <a id="link-card-vocab" class="eg sm" href="https://primary.ebs.co.kr/course/view?courseId=100006263"><span class="eg-label">EBS에서 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+  <a id="link-card-math" class="eg sm" href="https://primary.ebs.co.kr/course/view?courseId=100006221"><span class="eg-label">EBS에서 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+  <a id="link-card-hist-1" class="eg sm" href="https://primary.ebs.co.kr/course/view?courseId=10016271"><span class="eg-label">1편 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+  <a id="link-card-hist-2" class="eg sm" href="https://primary.ebs.co.kr/course/view?courseId=10016272"><span class="eg-label">2편 보기</span><span class="eg-arrow" aria-hidden="true">↗</span></a>
+</div>
+
+<div class="sr-only" id="live" aria-live="polite"></div>
+
+<script>
+/* 학원 대체 강의 단독 웹(lectures.html): Firebase에 바로 동기화한다 — 개인 코드는 여기 넣지 않는다 */
+window.__LECTURE_SYNC_MODE = 'direct';
+window.__LECTURE_STANDALONE = true;
+</script>
+<script>
+(function(){
+  'use strict';
+
+  /* =========================================================
+     저장: 이 앱 전용 프리픽스 winterLecture. 만 쓴다.
+     · winterLecture.done.<YYYY-MM-DD>.<p2|p3> = {"c":"과목id","n":강의번호}
+     ========================================================= */
+  var PREFIX = 'winterLecture.';
+  var DONE_PREFIX = PREFIX + 'done.';
+
+  var WEEK_KO = ['일요일','월요일','화요일','수요일','목요일','금요일','토요일'];
+  var DAY_KO = ['일','월','화','수','목','금','토'];
+
+  /* 강의 데이터 (검증된 사실 그대로) */
+  var COURSES = {
+    vocab: { id:'vocab', short:'어휘',       chip:'국어', chipCls:'kor',  title:'어휘가 문해력이다 초등 4학년 2학기', teacher:'김형기 선생님',       total:20, period:'365일', book:'교재 있음 (2022개정)' },
+    math:  { id:'math',  short:'만점왕 수학',  chip:'수학', chipCls:'math', title:'만점왕 수학 4-2',                  teacher:'조은아 선생님',       total:55, period:'365일', book:'교재 있음 (2022개정)' },
+    hist:  { id:'hist',  short:'한국사',       chip:'사회', chipCls:'soc',  title:'초등 스토리 한국사 1·2',            teacher:'김보미·이선희 선생님', total:48, period:'168일', book:'교재 없음 (5~6학년)' }
+  };
+  var COURSE_ORDER = ['vocab','hist','math'];
+
+  /* 주간 시간표 — 점심 후 2교시(30분), 3교시(40분)
+     · 월·수·금 2교시: 어휘 20강 → (완강 후) 한국사
+     · 화·목 2교시: 한국사
+     · 월~금 3교시: 만점왕 수학 4-2 */
+  var SCHEDULE = {
+    1: { p2: ['vocab','hist'], p3: ['math'] },
+    2: { p2: ['hist'],         p3: ['math'] },
+    3: { p2: ['vocab','hist'], p3: ['math'] },
+    4: { p2: ['hist'],         p3: ['math'] },
+    5: { p2: ['vocab','hist'], p3: ['math'] }
+  };
+  var WEEK_ROWS = [ { dow:1, day:'월' }, { dow:2, day:'화' }, { dow:3, day:'수' }, { dow:4, day:'목' }, { dow:5, day:'금' } ];
+  var SUBJECT_TAG = { vocab:'국어', math:'수학', hist:'사회' };
+
+  function el(id){ return document.getElementById(id); }
+  function pad2(n){ return (n < 10 ? '0' : '') + n; }
+  function trim(s){ return String(s == null ? '' : s).replace(/^\s+|\s+$/g, ''); }
+
+  /* =========================================================
+     날짜 · 요일 (Asia/Seoul 기준)
+     테스트용: window.__forceDate = 'YYYY-MM-DD' 또는 Date, __lectureBoard.setDate()
+     ========================================================= */
+  function dateParts(now){
+    try {
+      var fp = new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Seoul', year:'numeric', month:'2-digit', day:'2-digit' }).formatToParts(now);
+      var o = {};
+      for (var i=0;i<fp.length;i++){ if (fp[i].type !== 'literal') o[fp[i].type] = fp[i].value; }
+      if (o.year && o.month && o.day) return o;
+    } catch(e){}
+    var t = new Date(now.getTime() + 9*3600*1000);
+    return { year:String(t.getUTCFullYear()), month:pad2(t.getUTCMonth()+1), day:pad2(t.getUTCDate()) };
+  }
+
+  function makeDay(y, mo, d){
+    var dow = new Date(Date.UTC(y, mo-1, d)).getUTCDay();
+    return {
+      iso: y + '-' + pad2(mo) + '-' + pad2(d),
+      y: y, m: mo, d: d, dow: dow,
+      label: y + '년 ' + mo + '월 ' + d + '일 ' + WEEK_KO[dow],
+      dayShort: DAY_KO[dow],
+      weekday: dow >= 1 && dow <= 5
+    };
+  }
+
+  function todayInfo(){
+    var forced = window.__forceDate;
+    if (forced){
+      if (Object.prototype.toString.call(forced) === '[object Date]'){
+        var p = dateParts(forced);
+        return makeDay(+p.year, +p.month, +p.day);
+      }
+      var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(forced));
+      if (m) return makeDay(+m[1], +m[2], +m[3]);
+    }
+    var q = dateParts(new Date());
+    return makeDay(+q.year, +q.month, +q.day);
+  }
+
+  /* =========================================================
+     저장소 읽기/쓰기 (localStorage 없으면 메모리 대체)
+     ========================================================= */
+  var memStore = {};
+  function storageGet(k){
+    try { return window.localStorage.getItem(k); }
+    catch(e){ return Object.prototype.hasOwnProperty.call(memStore, k) ? memStore[k] : null; }
+  }
+  function storageSet(k, v){
+    try { window.localStorage.setItem(k, v); }
+    catch(e){ memStore[k] = v; }
+  }
+  function storageRemove(k){
+    try { window.localStorage.removeItem(k); }
+    catch(e){ delete memStore[k]; }
+  }
+  function storageKeys(){
+    var keys = [], seen = {};
+    try {
+      for (var i=0;i<window.localStorage.length;i++){
+        var k = window.localStorage.key(i);
+        if (k && !seen[k]){ seen[k] = 1; keys.push(k); }
+      }
+    } catch(e){}
+    for (var mk in memStore){
+      if (Object.prototype.hasOwnProperty.call(memStore, mk) && !seen[mk]){ seen[mk] = 1; keys.push(mk); }
+    }
+    return keys;
+  }
+
+  function readRecords(){
+    var out = [];
+    var keys = storageKeys();
+    for (var i=0;i<keys.length;i++){
+      var k = keys[i];
+      if (k.indexOf(DONE_PREFIX) !== 0) continue;
+      var rest = k.slice(DONE_PREFIX.length);
+      var dot = rest.lastIndexOf('.');
+      if (dot < 0) continue;
+      var date = rest.slice(0, dot), slot = rest.slice(dot + 1);
+      var raw = storageGet(k), rec = null;
+      try { rec = JSON.parse(raw); } catch(e){ rec = null; }
+      if (rec && typeof rec.c === 'string'){
+        out.push({ key:k, date:date, slot:slot, c:rec.c, n:Number(rec.n) || 0 });
+      }
+    }
+    return out;
+  }
+
+  function findRec(recs, key){
+    for (var i=0;i<recs.length;i++){ if (recs[i].key === key) return recs[i]; }
+    return null;
+  }
+
+  /* 완료한 강의 수: 과목 c의 기록 개수 (n 중복 없이) */
+  function countFor(recs, c){
+    var seen = {}, plain = 0;
+    for (var i=0;i<recs.length;i++){
+      var r = recs[i];
+      if (r.c !== c) continue;
+      if (r.n > 0) seen[r.n] = 1; else plain++;
+    }
+    return Object.keys(seen).length + plain;
+  }
+
+  /* 슬롯 큐: doneCount < total 인 첫 강좌가 현재 강좌. 다 들었으면 null */
+  function currentInQueue(recs, queue){
+    for (var i=0;i<queue.length;i++){
+      var id = queue[i], co = COURSES[id];
+      var done = countFor(recs, id);
+      if (done < co.total) return { id:id, done:done, next: done + 1, total: co.total };
+    }
+    return null;
+  }
+
+  /* 오늘 이 교시를 마친 뒤의 '다음 강의' */
+  function nextAfterToday(recs, queue, rec){
+    for (var i=0;i<queue.length;i++){
+      var id = queue[i], co = COURSES[id];
+      if (id === rec.c){
+        if (rec.n > 0 && rec.n < co.total) return { id:id, n: rec.n + 1 };
+        continue;
+      }
+      var done = countFor(recs, id);
+      if (done < co.total) return { id:id, n: done + 1 };
+    }
+    return null;
+  }
+
+  /* =========================================================
+     렌더
+     ========================================================= */
+  var linkStage = null;
+
+  function stageAll(host){
+    if (!host || !linkStage) return;
+    while (host.firstChild) linkStage.appendChild(host.firstChild);
+  }
+
+  function setChip(node, co){
+    node.className = 'subj-chip ' + (co.chipCls || 'kor');
+    node.textContent = co.chip;
+  }
+
+  /* 오늘 카드의 EBS 링크 — 한국사는 1편(1~24강)/2편(25~48강)으로 나눠 연결 */
+  function todayLinkFor(id, n){
+    if (id === 'hist') return el('link-today-hist-' + (n > 24 ? 2 : 1));
+    return el('link-today-' + id);
+  }
+
+  function slotUi(slot){
+    return {
+      card: el('slot' + slot.toUpperCase()),
+      chip: el(slot + 'Chip'),
+      track: el(slot + 'Track'),
+      title: el(slot + 'Title'),
+      meta: el(slot + 'Meta'),
+      teacher: el(slot + 'Teacher'),
+      count: el(slot + 'Count'),
+      linkHost: el(slot + 'LinkHost'),
+      btn: el(slot + 'Btn'),
+      note: el(slot + 'Note')
+    };
+  }
+
+  function renderSlot(slot, t, recs){
+    var ui = slotUi(slot);
+    var queue = SCHEDULE[t.dow][slot];
+    var key = DONE_PREFIX + t.iso + '.' + slot;
+    var rec = findRec(recs, key);
+    slotCourse[slot] = null;
+
+    ui.card.classList.remove('is-done', 'is-complete', 'just-done');
+    ui.meta.classList.remove('no-count');
+    stageAll(ui.linkHost);
+
+    /* 오늘 이미 들음 */
+    if (rec){
+      var co = COURSES[rec.c] || COURSES[queue[0]];
+      var n = rec.n > 0 ? rec.n : Math.min(countFor(recs, rec.c), co.total);
+      slotCourse[slot] = { id: co.id, n: n };
+      ui.card.classList.add('is-done');
+      setChip(ui.chip, co);
+      ui.track.textContent = co.short;
+      ui.title.textContent = co.title;
+      ui.teacher.textContent = co.teacher;
+      ui.count.textContent = n + '강 / ' + co.total + '강';
+      var a = todayLinkFor(co.id, n);
+      if (a) ui.linkHost.appendChild(a);
+      ui.btn.hidden = false;
+      ui.btn.setAttribute('aria-pressed', 'true');
+      ui.btn.textContent = '✅ 오늘 들었어요!';
+      var nx = nextAfterToday(recs, queue, { c: co.id, n: n });
+      if (!nx){
+        ui.note.textContent = '이 시간의 강의를 모두 완강했어요! 🎉';
+      } else {
+        ui.note.textContent = '다음엔 ' + COURSES[nx.id].short + ' ' + nx.n + '강을 들어요.';
+      }
+      ui.note.hidden = false;
+      return;
+    }
+
+    /* 아직 안 들음 */
+    var cur = currentInQueue(recs, queue);
+    if (cur){
+      var c2 = COURSES[cur.id];
+      slotCourse[slot] = { id: cur.id, n: cur.next };
+      setChip(ui.chip, c2);
+      ui.track.textContent = c2.short;
+      ui.title.textContent = c2.title;
+      ui.teacher.textContent = c2.teacher;
+      ui.count.textContent = cur.next + '강 / ' + c2.total + '강';
+      var a2 = todayLinkFor(c2.id, cur.next);
+      if (a2) ui.linkHost.appendChild(a2);
+      ui.btn.hidden = false;
+      ui.btn.setAttribute('aria-pressed', 'false');
+      ui.btn.textContent = '다 들었어요';
+      var note = '';
+      if (queue.length > 1 && cur.id === queue[0]){
+        note = c2.short + ' ' + c2.total + '강을 다 들으면 ' + COURSES[queue[1]].short + '로 이어져요 · 지금 ' + cur.done + '/' + c2.total + '강';
+      } else if (queue.length > 1){
+        note = COURSES[queue[0]].short + '는 완강했어요. 이제 ' + c2.short + ' 차례예요!';
+      }
+      ui.note.textContent = note;
+      ui.note.hidden = !note;
+      return;
+    }
+
+    /* 큐 전체 완강 */
+    ui.card.classList.add('is-complete');
+    ui.meta.classList.add('no-count');
+    ui.chip.className = 'subj-chip done';
+    ui.chip.textContent = '완강';
+    ui.track.textContent = '🎉';
+    ui.title.textContent = '🎉 완강!';
+    ui.teacher.textContent = '이 시간의 강의를 모두 다 들었어요.';
+    ui.count.textContent = '';
+    ui.btn.hidden = true;
+    ui.btn.setAttribute('aria-pressed', 'false');
+    ui.btn.textContent = '다 들었어요';
+    ui.note.textContent = '';
+    ui.note.hidden = true;
+  }
+
+  function renderToday(t, recs){
+    el('todayDate').textContent = t.label;
+    var weekend = !t.weekday;
+    el('weekendCard').hidden = !weekend;
+    el('slotP2').hidden = weekend;
+    el('slotP3').hidden = weekend;
+    var pill = el('todayProgress');
+    pill.hidden = weekend;
+
+    if (weekend){
+      slotCourse.p2 = null;
+      slotCourse.p3 = null;
+      stageAll(el('p2LinkHost'));
+      stageAll(el('p3LinkHost'));
+      return;
+    }
+
+    renderSlot('p2', t, recs);
+    renderSlot('p3', t, recs);
+
+    var nDone = 0;
+    if (findRec(recs, DONE_PREFIX + t.iso + '.p2')) nDone++;
+    if (findRec(recs, DONE_PREFIX + t.iso + '.p3')) nDone++;
+    pill.textContent = nDone === 2 ? '오늘 2 / 2 완료! 🎉' : '오늘 ' + nDone + ' / 2교시';
+    pill.classList.toggle('full', nDone === 2);
+  }
+
+  function renderTimetable(t, recs){
+    var html = '';
+    for (var r=0; r<WEEK_ROWS.length; r++){
+      var row = WEEK_ROWS[r];
+      var isToday = t.weekday && t.dow === row.dow;
+      html += '<div class="tt-row' + (isToday ? ' is-today' : '') + '" data-dow="' + row.dow + '">';
+      html += '<span class="tt-day">' + row.day + (isToday ? '<span class="sr-only"> (오늘)</span>' : '') + '</span>';
+
+      for (var s=0; s<2; s++){
+        var slot = s === 0 ? 'p2' : 'p3';
+        var queue = SCHEDULE[row.dow][slot];
+        var cur = currentInQueue(recs, queue);
+        var label, small;
+
+        if (!cur){
+          label = '완강';
+          small = '🎉 완강!';
+        } else {
+          label = COURSES[cur.id].short;
+          small = SUBJECT_TAG[cur.id] || COURSES[cur.id].chip;
+        }
+
+        var rec = isToday ? findRec(recs, DONE_PREFIX + t.iso + '.' + slot) : null;
+        if (rec){
+          var rco = COURSES[rec.c];
+          if (rco) label = rco.short;
+          small = '오늘 완료 ✓';
+        }
+        html += '<div class="tt-cell ' + slot + (rec ? ' is-done' : '') + '"><b>' + label + '</b><small>' + small + '</small></div>';
+      }
+      html += '</div>';
+    }
+    el('ttRows').innerHTML = html;
+  }
+
+  function renderCourses(recs){
+    for (var i=0; i<COURSE_ORDER.length; i++){
+      var id = COURSE_ORDER[i];
+      var co = COURSES[id];
+      var done = Math.min(countFor(recs, id), co.total);
+      var card = el('cc-' + id);
+      var fill = el('ccFill-' + id);
+      var bar = el('ccBar-' + id);
+      var count = el('ccCount-' + id);
+      var state = el('ccState-' + id);
+      var host = el('ccLinks-' + id);
+      var pct = co.total ? Math.round(done / co.total * 100) : 0;
+      var complete = done >= co.total;
+
+      fill.style.width = pct + '%';
+      bar.setAttribute('aria-valuenow', done);
+      count.textContent = done + ' / ' + co.total + '강';
+      card.classList.toggle('is-complete', complete);
+      state.textContent = complete ? '🎉 완강!' : '다음 ' + (done + 1) + '강';
+
+      /* 정적 앵커를 알맞은 카드 자리로 옮긴다 */
+      stageAll(host);
+      if (id === 'hist'){
+        host.appendChild(el('link-card-hist-1'));
+        host.appendChild(el('link-card-hist-2'));
+      } else {
+        host.appendChild(el('link-card-' + id));
+      }
+    }
+  }
+
+  /* =========================================================
+     📝 복습 퀴즈
+     · winterLecture.quiz.<quizId> = { id, course, label, title, updatedAt,
+         questions:[{ q, choices:[...], ans:0~4, explain }] }
+     · winterLecture.quizResult.<quizId> = { score, total, answers:[...], at }
+     퀴즈는 열 때마다 저장소에서 새로 읽으므로, 새 키를 넣으면 보드에 바로 나타난다.
+     ========================================================= */
+  var QUIZ_PREFIX = PREFIX + 'quiz.';
+  var QUIZ_RESULT_PREFIX = PREFIX + 'quizResult.';
+  var QUIZ_CIRCLE = ['①','②','③','④','⑤','⑥','⑦','⑧'];
+
+  var qState = { selectedId: null, views: {} };
+  var slotCourse = { p2: null, p3: null };
+  var quizCache = [];
+
+  function readQuizzes(){
+    var keys = storageKeys();
+    var out = [];
+    var used = {};
+    for (var i=0; i<keys.length; i++){
+      var k = keys[i];
+      if (k.indexOf(QUIZ_PREFIX) !== 0) continue;
+      var keyId = k.slice(QUIZ_PREFIX.length);
+      var data = null;
+      try { data = JSON.parse(storageGet(k)); } catch(e){ data = null; }
+      if (!data || typeof data !== 'object' || !data.questions || typeof data.questions.length !== 'number') continue;
+      var qs = [];
+      for (var j=0; j<data.questions.length; j++){
+        var q = data.questions[j];
+        if (!q || typeof q.q !== 'string' || !q.choices || typeof q.choices.length !== 'number') continue;
+        var choices = [];
+        for (var c=0; c<q.choices.length; c++) choices.push(String(q.choices[c]));
+        if (choices.length < 2) continue;
+        var ans = Number(q.ans);
+        if (!isFinite(ans) || Math.floor(ans) !== ans || ans < 0 || ans >= choices.length) continue;
+        qs.push({ q: q.q, choices: choices, ans: ans, explain: (typeof q.explain === 'string') ? q.explain : '' });
+      }
+      if (!qs.length) continue;
+      var id = (typeof data.id === 'string' && data.id) ? data.id : keyId;
+      if (used[id]) continue;
+      used[id] = 1;
+      out.push({
+        id: id,
+        keyId: keyId,
+        course: (typeof data.course === 'string') ? data.course : '',
+        label: (typeof data.label === 'string' && data.label) ? data.label : keyId,
+        title: (typeof data.title === 'string') ? data.title : '',
+        updatedAt: (typeof data.updatedAt === 'string') ? data.updatedAt : '',
+        questions: qs
+      });
+    }
+    out.sort(function(a, b){
+      var ua = a.updatedAt || '', ub = b.updatedAt || '';
+      if (ua !== ub) return ua < ub ? 1 : -1;
+      return a.keyId < b.keyId ? -1 : (a.keyId > b.keyId ? 1 : 0);
+    });
+    return out;
+  }
+
+  function readQuizResult(qid){
+    var r = null;
+    try { r = JSON.parse(storageGet(QUIZ_RESULT_PREFIX + qid)); } catch(e){ r = null; }
+    if (!r || typeof r !== 'object') return null;
+    var score = Number(r.score), total = Number(r.total);
+    if (!isFinite(score) || !isFinite(total) || total <= 0) return null;
+    return {
+      score: score,
+      total: total,
+      answers: (r.answers && typeof r.answers.length === 'number') ? r.answers : null,
+      at: Number(r.at) || 0
+    };
+  }
+
+  /* "한국사 1·2강" → [1,2], "수학 3강" → [3], "1~4강" → [1,2,3,4] */
+  function lectureRangeFromLabel(label){
+    var m = /(\d+)\s*(?:[·.,~\-–]\s*(\d+))?\s*강/.exec(String(label || ''));
+    if (!m) return null;
+    var a = parseInt(m[1], 10), b = m[2] ? parseInt(m[2], 10) : a;
+    if (b < a){ var t = a; a = b; b = t; }
+    if (b - a > 30) return null;
+    var arr = [];
+    for (var n=a; n<=b; n++) arr.push(n);
+    return arr;
+  }
+
+  /* 오늘 이 교시 강의(과목·강의번호)에 맞는 퀴즈: 정확히 그 강의가 들어간 퀴즈 → 같은 과목 최신 퀴즈 → 없음 */
+  function quizForSlot(courseId, n, quizzes){
+    var exact = null, same = null;
+    for (var i=0; i<quizzes.length; i++){
+      var q = quizzes[i];
+      if (q.course !== courseId) continue;
+      if (!same) same = q;
+      var nums = lectureRangeFromLabel(q.label);
+      if (nums && nums.indexOf(n) >= 0 && !exact) exact = q;
+    }
+    return exact || same;
+  }
+
+  function getQuizView(quiz){
+    var n = quiz.questions.length;
+    var v = qState.views[quiz.id];
+    if (!v || !v.answers || v.answers.length !== n){
+      var arr = [];
+      for (var i=0; i<n; i++) arr.push(-1);
+      v = { answers: arr, graded: false, score: 0 };
+      qState.views[quiz.id] = v;
+    }
+    for (var j=0; j<n; j++){
+      var a = v.answers[j];
+      if (typeof a !== 'number' || Math.floor(a) !== a || a < 0 || a >= quiz.questions[j].choices.length) v.answers[j] = -1;
+    }
+    return v;
+  }
+
+  function findQuiz(quizzes, id){
+    for (var i=0; i<quizzes.length; i++){ if (quizzes[i].id === id) return quizzes[i]; }
+    return null;
+  }
+
+  /* 지금 고른 퀴즈. 고른 적이 없거나 사라졌으면 가장 최신 퀴즈 */
+  function currentQuiz(quizzes){
+    if (!quizzes.length) return null;
+    var cur = findQuiz(quizzes, qState.selectedId);
+    if (cur) return cur;
+    qState.selectedId = quizzes[0].id;
+    return quizzes[0];
+  }
+
+  function scoreMessage(score, total){
+    if (score >= total) return '완벽해요! 만점이에요!';
+    if (score >= Math.ceil(total * 0.8)) return '아주 잘했어요! 해설로 틀린 문제만 확인해요.';
+    if (score >= Math.ceil(total * 0.6)) return '잘했어요! 해설을 읽고 한 번 더 도전해 봐요.';
+    return '괜찮아요! 해설을 꼼꼼히 읽고 다시 도전해 봐요.';
+  }
+
+  function scrollToNode(node, block){
+    if (!node) return;
+    try { node.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: block || 'start' }); }
+    catch(e){ node.scrollIntoView(); }
+  }
+
+  function selectQuiz(id, shouldScroll){
+    qState.selectedId = id;
+    renderQuizzes();
+    if (shouldScroll) scrollToNode(el('quizSec'), 'start');
+  }
+
+  function chooseAnswer(quizId, qi, c){
+    var quiz = findQuiz(readQuizzes(), quizId);
+    if (!quiz) return;
+    var view = getQuizView(quiz);
+    if (view.graded) return;
+    if (!quiz.questions[qi] || c < 0 || c >= quiz.questions[qi].choices.length) return;
+    view.answers[qi] = c;
+    var item = el('qList').querySelector('.q-item[data-qi="' + qi + '"]');
+    if (item){
+      var btns = item.querySelectorAll('.q-choice');
+      for (var b=0; b<btns.length; b++) btns[b].setAttribute('aria-pressed', b === c ? 'true' : 'false');
+    }
+    updateQuizProgress(quiz, view);
+  }
+
+  function gradeQuiz(quizId){
+    var quiz = findQuiz(readQuizzes(), quizId);
+    if (!quiz) return false;
+    var view = getQuizView(quiz);
+    if (view.graded) return false;
+    var total = quiz.questions.length;
+    var answers = [], score = 0, left = 0;
+    for (var q=0; q<total; q++){
+      var a = view.answers[q];
+      if (a < 0) left++;
+      answers.push(a);
+      if (a === quiz.questions[q].ans) score++;
+    }
+    if (left > 0){ announce('아직 ' + left + '문제 남았어요.'); return false; }
+    view.graded = true;
+    view.score = score;
+    storageSet(QUIZ_RESULT_PREFIX + quiz.id, JSON.stringify({ score: score, total: total, answers: answers, at: Date.now() }));
+    qState.selectedId = quiz.id;
+    renderQuizzes();
+    syncAfterAction();
+    scrollToNode(el('qResult'), 'start');
+    announce('채점 완료! ' + total + '점 만점에 ' + score + '점이에요.');
+    return true;
+  }
+
+  function retryQuiz(quizId){
+    var quiz = findQuiz(readQuizzes(), quizId);
+    if (!quiz) return;
+    var arr = [];
+    for (var q=0; q<quiz.questions.length; q++) arr.push(-1);
+    qState.views[quiz.id] = { answers: arr, graded: false, score: 0 };
+    qState.selectedId = quiz.id;
+    renderQuizzes();
+    scrollToNode(el('quizCard'), 'start');
+    announce('퀴즈를 다시 시작해요. 보기를 처음부터 골라 보세요.');
+  }
+
+  function updateQuizProgress(quiz, view){
+    var total = quiz.questions.length;
+    var answered = 0;
+    for (var i=0; i<total; i++) if (view.answers[i] >= 0) answered++;
+    var done = view.graded ? view.score : answered;
+    el('qProgressTxt').textContent = view.graded ? (view.score + ' / ' + total + '점') : (answered + ' / ' + total + ' 선택함');
+    el('qBarFill').style.width = Math.round(done / total * 100) + '%';
+    el('qBar').classList.toggle('is-full', done >= total);
+    el('qSubmit').disabled = view.graded || answered < total;
+    var hint = el('qHint');
+    if (view.graded){
+      hint.textContent = '다시 풀면 새 점수가 저장돼요.';
+    } else if (answered >= total){
+      hint.textContent = '다 골랐어요! 채점하기를 눌러 점수를 확인해요.';
+    } else if (answered === 0){
+      hint.textContent = '보기를 하나씩 골라요. ' + total + '문제를 다 고르면 채점할 수 있어요.';
+    } else {
+      hint.textContent = '아직 ' + (total - answered) + '문제 남았어요. 다 고르면 채점할 수 있어요.';
+    }
+  }
+
+  function buildQuestion(quiz, qi, view){
+    var q = quiz.questions[qi];
+    var chosen = view.answers[qi];
+    var li = document.createElement('li');
+    li.className = 'q-item';
+    li.setAttribute('data-qi', String(qi));
+    if (view.graded) li.classList.add(chosen === q.ans ? 'is-correct' : 'is-wrong');
+
+    var head = document.createElement('div');
+    head.className = 'q-head-row';
+    var num = document.createElement('span');
+    num.className = 'q-num';
+    num.textContent = 'Q' + (qi + 1);
+    var txt = document.createElement('p');
+    txt.className = 'q-text';
+    txt.textContent = q.q;
+    head.appendChild(num);
+    head.appendChild(txt);
+    li.appendChild(head);
+
+    var box = document.createElement('div');
+    box.className = 'q-choices';
+    box.setAttribute('role', 'group');
+    box.setAttribute('aria-label', 'Q' + (qi + 1) + ' 보기');
+    for (var c=0; c<q.choices.length; c++){
+      (function(c){
+        var sel = chosen === c;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'q-choice';
+        b.setAttribute('data-qi', String(qi));
+        b.setAttribute('data-choice', String(c));
+        b.setAttribute('aria-pressed', sel ? 'true' : 'false');
+        if (view.graded){
+          b.disabled = true;
+          if (c === q.ans) b.classList.add('is-correct');
+          else if (sel) b.classList.add('is-wrong');
+          else b.classList.add('is-dim');
+        }
+        var mk = document.createElement('span');
+        mk.className = 'q-mark';
+        mk.setAttribute('aria-hidden', 'true');
+        mk.textContent = QUIZ_CIRCLE[c] || String(c + 1);
+        var ct = document.createElement('span');
+        ct.className = 'q-choice-txt';
+        ct.textContent = q.choices[c];
+        b.appendChild(mk);
+        b.appendChild(ct);
+        if (view.graded && (c === q.ans || sel)){
+          var tag = document.createElement('span');
+          tag.className = 'q-tag';
+          tag.textContent = (c === q.ans) ? '정답' : '내가 고른 답';
+          b.appendChild(tag);
+        }
+        b.addEventListener('click', function(){ chooseAnswer(quiz.id, qi, c); });
+        box.appendChild(b);
+      })(c);
+    }
+    li.appendChild(box);
+
+    if (view.graded && q.explain){
+      var ex = document.createElement('div');
+      ex.className = 'q-explain';
+      var ek = document.createElement('span');
+      ek.className = 'q-explain-k';
+      ek.textContent = '💡 해설';
+      var et = document.createElement('span');
+      et.className = 'q-explain-t';
+      et.textContent = q.explain;
+      ex.appendChild(ek);
+      ex.appendChild(et);
+      li.appendChild(ex);
+    }
+    return li;
+  }
+
+  function renderQuizCard(quiz){
+    var co = COURSES[quiz.course];
+    var view = getQuizView(quiz);
+    var total = quiz.questions.length;
+
+    el('qChip').className = 'subj-chip ' + (co ? co.chipCls : 'kor');
+    el('qChip').textContent = co ? co.chip : '퀴즈';
+    el('qLabel').textContent = quiz.label;
+    var meta = total + '문제';
+    if (quiz.updatedAt) meta += ' · ' + quiz.updatedAt.replace(/-/g, '.') + ' 기준';
+    el('qMeta').textContent = meta;
+    el('qTitle').textContent = quiz.title || quiz.label;
+
+    var res = readQuizResult(quiz.id);
+    var last = el('qLast');
+    if (res && !view.graded){
+      last.textContent = '지난번 점수 ' + res.score + ' / ' + res.total + '점 · 다시 풀어 볼까요?';
+      last.hidden = false;
+    } else {
+      last.textContent = '';
+      last.hidden = true;
+    }
+
+    var list = el('qList');
+    list.innerHTML = '';
+    for (var qi=0; qi<total; qi++) list.appendChild(buildQuestion(quiz, qi, view));
+
+    var banner = el('qResult');
+    if (view.graded){
+      banner.hidden = false;
+      var great = view.score >= Math.ceil(total * 0.8);
+      banner.classList.toggle('is-great', great);
+      el('qResultIco').textContent = view.score >= total ? '🏆' : (great ? '👏' : (view.score >= Math.ceil(total * 0.6) ? '💪' : '🌱'));
+      el('qScoreTxt').textContent = view.score + ' / ' + total + '점!';
+      el('qScoreMsg').textContent = scoreMessage(view.score, total);
+    } else {
+      banner.hidden = true;
+    }
+
+    el('qSubmit').hidden = view.graded;
+    el('qRetryTop').hidden = !view.graded;
+    el('qRetryBottom').hidden = !view.graded;
+    updateQuizProgress(quiz, view);
+  }
+
+  function renderQuizChips(quizzes){
+    var host = el('quizChips');
+    host.innerHTML = '';
+    if (!quizzes.length){
+      host.hidden = true;
+      return;
+    }
+    host.hidden = false;
+    for (var i=0; i<quizzes.length; i++){
+      (function(q){
+        var co = COURSES[q.course];
+        var res = readQuizResult(q.id);
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'quiz-chip';
+        btn.setAttribute('data-quiz-id', q.id);
+        btn.setAttribute('aria-pressed', q.id === qState.selectedId ? 'true' : 'false');
+
+        var top = document.createElement('span');
+        top.className = 'qc-top';
+        var chip = document.createElement('span');
+        chip.className = 'subj-chip ' + (co ? co.chipCls : 'kor');
+        chip.textContent = co ? co.chip : '퀴즈';
+        var lab = document.createElement('span');
+        lab.className = 'qc-label';
+        lab.textContent = q.label;
+        top.appendChild(chip);
+        top.appendChild(lab);
+
+        var badge = document.createElement('span');
+        if (res){
+          var perfect = res.score >= res.total;
+          badge.className = 'qc-badge' + (perfect ? ' perfect' : '');
+          badge.textContent = perfect ? ('🏆 ' + res.score + '/' + res.total + '점') : ('최근 ' + res.score + '/' + res.total + '점');
+        } else {
+          badge.className = 'qc-badge none';
+          badge.textContent = '아직 안 풀었어요';
+        }
+        top.appendChild(badge);
+
+        var title = document.createElement('span');
+        title.className = 'qc-title';
+        title.textContent = q.title || q.label;
+
+        btn.appendChild(top);
+        btn.appendChild(title);
+        btn.addEventListener('click', function(){ selectQuiz(q.id, false); announce((q.title || q.label) + ' 퀴즈를 골랐어요.'); });
+        host.appendChild(btn);
+      })(quizzes[i]);
+    }
+  }
+
+  function renderSlotQuizButtons(quizzes){
+    var slots = ['p2', 'p3'];
+    for (var i=0; i<slots.length; i++){
+      var slot = slots[i];
+      var btn = el(slot + 'QuizBtn');
+      var main = el(slot + 'QuizMain');
+      var sub = el(slot + 'QuizSub');
+      var info = slotCourse[slot];
+      if (!btn) continue;
+      if (!info || !COURSES[info.id]){
+        btn.hidden = true;
+        btn.setAttribute('data-mode', '');
+        btn.setAttribute('data-quiz-id', '');
+        continue;
+      }
+      var co = COURSES[info.id];
+      var quiz = quizForSlot(info.id, info.n, quizzes);
+      btn.hidden = false;
+      if (quiz){
+        var res = readQuizResult(quiz.id);
+        main.textContent = '복습 퀴즈 풀기';
+        sub.textContent = quiz.label + ' · ' + (res ? ('최근 ' + res.score + '/' + res.total + '점') : (quiz.questions.length + '문제'));
+        btn.setAttribute('data-mode', 'quiz');
+        btn.setAttribute('data-quiz-id', quiz.id);
+        btn.setAttribute('aria-label', co.chip + ' 복습 퀴즈 풀기: ' + quiz.label + ' ' + (quiz.title || ''));
+      } else {
+        main.textContent = '이 강의 복습 퀴즈';
+        sub.textContent = '아직 없어요 · 새 퀴즈 요청하기';
+        btn.setAttribute('data-mode', 'request');
+        btn.setAttribute('data-quiz-id', '');
+        btn.setAttribute('aria-label', co.chip + ' 복습 퀴즈가 아직 없어요. 새 퀴즈 요청하기');
+      }
+    }
+  }
+
+  function renderQuizzes(){
+    quizCache = readQuizzes();
+    var quizzes = quizCache;
+    var cur = currentQuiz(quizzes);
+
+    var pill = el('quizCountPill');
+    pill.textContent = quizzes.length ? (quizzes.length + '개 퀴즈') : '준비 중';
+
+    var heroTxt = el('heroQuizTxt');
+    var heroBtn = el('heroQuizBtn');
+    if (cur){
+      heroTxt.textContent = '복습 퀴즈 · ' + cur.label;
+      heroBtn.setAttribute('aria-label', '복습 퀴즈로 이동: ' + cur.label + ' ' + (cur.title || ''));
+    } else {
+      heroTxt.textContent = '복습 퀴즈';
+      heroBtn.setAttribute('aria-label', '복습 퀴즈로 이동');
+    }
+
+    renderQuizChips(quizzes);
+
+    if (cur){
+      el('quizCard').hidden = false;
+      el('quizEmpty').hidden = true;
+      renderQuizCard(cur);
+    } else {
+      el('quizCard').hidden = true;
+      el('quizEmpty').hidden = false;
+    }
+
+    renderSlotQuizButtons(quizzes);
+  }
+
+  function onHeroQuizClick(){
+    renderQuizzes();
+    scrollToNode(el('quizSec'), 'start');
+    announce('복습 퀴즈로 이동했어요.');
+  }
+
+  function onSlotQuizClick(slot){
+    var btn = el(slot + 'QuizBtn');
+    var quizId = btn.getAttribute('data-quiz-id');
+    if (btn.getAttribute('data-mode') === 'quiz' && quizId){
+      qState.selectedId = quizId;
+      renderQuizzes();
+      scrollToNode(el('quizSec'), 'start');
+      var cur = currentQuiz(quizCache);
+      if (cur) announce(cur.label + ' 복습 퀴즈를 열었어요.');
+      return;
+    }
+    renderQuizzes();
+    var req = el('quizReq');
+    scrollToNode(req, 'center');
+    req.classList.remove('is-flash');
+    void req.offsetWidth;
+    req.classList.add('is-flash');
+    window.setTimeout(function(){ req.classList.remove('is-flash'); }, 1300);
+    try { var qrb = el('quizReqBtn'); if (qrb) qrb.focus({ preventScroll: true }); } catch(e){}
+    announce(window.__LECTURE_STANDALONE ? '아직 이 강의 복습 퀴즈가 없어요. 엄마 폰 피클 앱에서 퀴즈를 요청하면 여기에도 떠요.' : '아직 이 강의 복습 퀴즈가 없어요. 새 강의 퀴즈 요청하기를 눌러 보세요.');
+  }
+
+  function render(){
+    var t = todayInfo();
+    var recs = readRecords();
+    renderToday(t, recs);
+    renderTimetable(t, recs);
+    renderCourses(recs);
+    renderQuizzes();
+  }
+
+  /* =========================================================
+     동작: 다 들었어요 토글 + 살짝 축하
+     ========================================================= */
+  function announce(msg){
+    var live = el('live');
+    if (live) live.textContent = msg;
+  }
+
+  function reduceMotion(){
+    try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+    catch(e){ return false; }
+  }
+
+  function celebrate(card){
+    if (!card) return;
+    card.classList.remove('just-done');
+    void card.offsetWidth;
+    card.classList.add('just-done');
+
+    if (!reduceMotion()){
+      var colors = ['#FBBF24','#38BDF8','#34D399','#FDE68A','#60A5FA'];
+      for (var i=0; i<14; i++){
+        var sp = document.createElement('span');
+        sp.className = 'spark';
+        sp.setAttribute('aria-hidden', 'true');
+        var ang = (Math.PI * 2) * (i / 14) + (Math.random() * 0.4 - 0.2);
+        var dist = 70 + Math.random() * 85;
+        sp.style.setProperty('--dx', Math.round(Math.cos(ang) * dist) + 'px');
+        sp.style.setProperty('--dy', Math.round(Math.sin(ang) * dist * 0.75 - 20) + 'px');
+        sp.style.background = colors[i % colors.length];
+        sp.style.animationDelay = (Math.random() * 0.06) + 's';
+        card.appendChild(sp);
+      }
+    }
+    window.setTimeout(function(){ card.classList.remove('just-done'); }, 950);
+    window.setTimeout(function(){
+      var sps = card.querySelectorAll('.spark');
+      for (var k=0; k<sps.length; k++){ if (sps[k].parentNode) sps[k].parentNode.removeChild(sps[k]); }
+    }, 1100);
+  }
+
+  function toggle(slot){
+    var t = todayInfo();
+    if (!t.weekday) return;
+    var key = DONE_PREFIX + t.iso + '.' + slot;
+
+    if (storageGet(key) !== null){
+      storageRemove(key);
+      render();
+      syncAfterAction();
+      announce('오늘 ' + (slot === 'p2' ? '2교시' : '3교시') + ' 기록을 취소했어요.');
+      return;
+    }
+
+    var recs = readRecords();
+    var cur = currentInQueue(recs, SCHEDULE[t.dow][slot]);
+    if (!cur) return;
+
+    var rec = { c: cur.id, n: cur.next };
+    storageSet(key, JSON.stringify(rec));
+    render();
+    syncAfterAction();
+    celebrate(el('slot' + slot.toUpperCase()));
+    announce(COURSES[cur.id].short + ' ' + cur.next + '강을 다 들었어요!');
+  }
+
+  /* =========================================================
+     복습 퀴즈 씨앗 — 한국사 1·2강 (5지선다 10문제)
+     저장소에 이 퀴즈가 아직 없을 때만 넣는다 (이미 있으면 건드리지 않음).
+     단독 웹(lectures.html)을 처음 열었을 때도 바로 풀 수 있게 해 둔다.
+     ========================================================= */
+  var SEED_QUIZ_KEY = 'winterLecture.quiz.hist-01-02';
+  var SEED_QUIZ_JSON = "{\"id\":\"hist-01-02\",\"course\":\"hist\",\"label\":\"\ud55c\uad6d\uc0ac 1\u00b72\uac15\",\"title\":\"\uc120\uc0ac \uc2dc\ub300\uc758 \uc0dd\ud65c \ubaa8\uc2b5 (1\u00b72\uac15)\",\"updatedAt\":\"2026-12-22\",\"questions\":[{\"q\":\"'\uc120\uc0ac \uc2dc\ub300'\ub294 \uc5b4\ub5a4 \uc2dc\ub300\ub97c \ub9d0\ud560\uae4c\uc694?\",\"choices\":[\"\uacf5\ub8e1\uc774 \uc0b4\ub358 \uc2dc\ub300\",\"\uae00\uc790\ub85c \uc5ed\uc0ac\ub97c \uae30\ub85d\ud558\uae30 \uc774\uc804 \uc2dc\ub300\",\"\ub098\ub77c\uac00 \ucc98\uc74c \uc138\uc6cc\uc9c4 \uc2dc\ub300\",\"\uc885\uc774\uac00 \ubc1c\uba85\ub41c \uc774\ud6c4 \uc2dc\ub300\",\"\uccad\ub3d9 \ubb34\uae30\ub97c \uc4f0\uae30 \uc2dc\uc791\ud55c \uc2dc\ub300\"],\"ans\":1,\"explain\":\"\uae00\uc790\ub85c \uc5ed\uc0ac\ub97c \uae30\ub85d\ud558\uae30 \uc774\uc804(\u5148\u53f2) \uc2dc\ub300\ub97c \uc120\uc0ac \uc2dc\ub300\ub77c\uace0 \ud574\uc694.\"},{\"q\":\"\uad6c\uc11d\uae30 \uc2dc\ub300 \uc0ac\ub78c\ub4e4\uc774 \ub3cc\uc744 \uae68\ub728\ub9ac\uac70\ub098 \ub5bc\uc5b4 \ub0b4 \ub9cc\ub4e0 \ub3c4\uad6c\ub294?\",\"choices\":[\"\uac04\uc11d\uae30\",\"\uccad\ub3d9\uac80\",\"\ub5c0\uc11d\uae30\",\"\ubc18\ub2ec\ub3cc\uce7c\",\"\ucca0\uc81c \ub18d\uae30\uad6c\"],\"ans\":2,\"explain\":\"\ub3cc\uc744 \uae68\ub728\ub9ac\uac70\ub098 \ub5bc\uc5b4 \ub0b4 \ub9cc\ub4e0 \uc8fc\uba39\ub3c4\ub07c \uac19\uc740 \ub3c4\uad6c\ub97c \ub5c0\uc11d\uae30\ub77c\uace0 \ud574\uc694.\"},{\"q\":\"\uad6c\uc11d\uae30 \uc2dc\ub300 \uc0ac\ub78c\ub4e4\uc774 \ud55c\uacf3\uc5d0 \uc624\ub798 \uc0b4\uc9c0 \uc54a\uace0 \uc790\uc8fc \uc62e\uaca8 \ub2e4\ub2cc \uc774\uc720\ub294?\",\"choices\":[\"\uc9d1 \uc9d3\ub294 \uac8c \uadc0\ucc2e\uc544\uc11c\",\"\ub2e4\ub978 \ub9c8\uc744 \uce5c\uad6c\ub97c \ub9cc\ub098\ub824\uace0\",\"\uac15\ubb3c\uc774 \ub108\ubb34 \ucc28\uac00\uc6cc\uc11c\",\"\uba39\uc744 \uac83\uc744 \ucc3e\uc544 \uc0ac\ub0e5\ud558\uace0 \uc5f4\ub9e4\ub97c \ub530 \uba39\uc5b4\uc11c\",\"\ub18d\uc0ac\uc9c0\uc744 \ub545\uc774 \ubd80\uc871\ud574\uc11c\"],\"ans\":3,\"explain\":\"\uc0ac\ub0e5\uacfc \ucc44\uc9d1\uc744 \ud574\uc11c \uba39\uac70\ub9ac\uac00 \ub5a8\uc5b4\uc9c0\uba74 \ub2e4\ub978 \uacf3\uc73c\ub85c \uc774\ub3d9\ud558\uba70 \uc0b4\uc558\uc5b4\uc694.\"},{\"q\":\"\uc2e0\uc11d\uae30 \uc2dc\ub300 \uc0ac\ub78c\ub4e4\uc774 \uac15\uac00\ub098 \ubc14\ub2f7\uac00\uc5d0 '\uc6c0\uc9d1'\uc744 \uc9d3\uace0 \ud55c\uacf3\uc5d0 \ubaa8\uc5ec \uc0b4\uac8c \ub41c \uac00\uc7a5 \ud070 \uc774\uc720\ub294?\",\"choices\":[\"\ub18d\uc0ac\ub97c \uc9d3\uae30 \uc2dc\uc791\ud574\uc11c\",\"\ud070 \uc131\uc744 \uc313\uae30 \uc704\ud574\uc11c\",\"\ubc30\ub97c \ud06c\uac8c \ub9cc\ub4e4\uc5b4\uc11c\",\"\ubb34\uc5ed\uc744 \uc2dc\uc791\ud574\uc11c\",\"\uc655\uc758 \uba85\ub839\uc774 \uc788\uc5b4\uc11c\"],\"ans\":0,\"explain\":\"\ub18d\uc0ac\ub97c \uc9d3\uace0 \uac00\ucd95\uc744 \uae30\ub974\uba74\uc11c \ud55c\uacf3\uc5d0 \uc815\ucc29\ud574 \uc6c0\uc9d1 \uc0dd\ud65c\uc744 \uc2dc\uc791\ud588\uc5b4\uc694.\"},{\"q\":\"\uc2e0\uc11d\uae30 \uc2dc\ub300\uc5d0 \uc4f0\ub358 \ud1a0\uae30 \uc911, \ubc14\ub2e5\uc774 \ubfb0\uc871\ud574\uc11c \ubaa8\ub798\ub545\uc5d0 \uaf42\uc544 \uc138\uc6b0\uae30 \uc88b\uc558\ub358 \ud1a0\uae30\ub294?\",\"choices\":[\"\ubbfc\ubb34\ub2ac \ud1a0\uae30\",\"\uccad\uc790\",\"\ubc31\uc790\",\"\uc639\uae30\",\"\ube57\uc0b4\ubb34\ub2ac \ud1a0\uae30\"],\"ans\":4,\"explain\":\"\ube57\uc0b4\ubb34\ub2ac \ud1a0\uae30\ub294 \ubc14\ub2e5\uc774 \ubfb0\uc871\ud574 \uac15\uac00\ub098 \ubc14\ub2f7\uac00 \ubaa8\ub798\ub545\uc5d0 \uaf42\uc544 \uc4f0\uae30 \ud3b8\ud588\uc5b4\uc694.\"},{\"q\":\"\uc2e0\uc11d\uae30 \uc2dc\ub300 \uc0ac\ub78c\ub4e4\uc774 \ub3cc\uc744 \ub9e4\ub044\ub7fd\uac8c \uac08\uc544 \ub9cc\ub4e0 \ub3c4\uad6c\ub97c \ubb34\uc5c7\uc774\ub77c \ubd80\ub97c\uae4c\uc694?\",\"choices\":[\"\ub5c0\uc11d\uae30\",\"\uc8fc\uba39\ub3c4\ub07c\",\"\uac04\uc11d\uae30\",\"\ube44\ud30c\ud615 \ub3d9\uac80\",\"\ucca0\uae30\"],\"ans\":2,\"explain\":\"\ub3cc\uc744 \uac08\uc544\uc11c \uc815\uad50\ud558\uac8c \ub9cc\ub4e0 \ub3c4\uad6c\ub97c \uac04\uc11d\uae30\ub77c\uace0 \ud574\uc694.\"},{\"q\":\"\uccad\ub3d9\uae30 \uc2dc\ub300\uc5d0 \uccad\ub3d9\uc774 \uc788\uc5c8\ub294\ub370\ub3c4 \ub18d\uc0ac \ub3c4\uad6c\ub294 \uc5ec\uc804\ud788 \ub3cc(\ubc18\ub2ec\ub3cc\uce7c \ub4f1)\uc744 \uc4f4 \uc774\uc720\ub294?\",\"choices\":[\"\uccad\ub3d9\uc774 \ub108\ubb34 \uac00\ubcbc\uc6cc\uc11c\",\"\ub3cc\uc774 \ub354 \uc608\ubed0\uc11c\",\"\ub18d\uc0ac\ub97c \uc548 \uc9c0\uc5b4\uc11c\",\"\uccad\ub3d9\uc740 \uadc0\ud574\uc11c \ubb34\uae30\ub098 \uc81c\uc0ac \ub3c4\uad6c\ub85c \uc8fc\ub85c \uc37c\uae30 \ub54c\ubb38\",\"\ub3cc\uc774 \uc1e0\ubcf4\ub2e4 \ub2e8\ub2e8\ud574\uc11c\"],\"ans\":3,\"explain\":\"\uccad\ub3d9\uc740 \uadc0\ud558\uace0 \ube44\uc2f8\uc11c \ubb34\uae30\u00b7\uc81c\uc0ac \ub3c4\uad6c\ub85c \uc8fc\ub85c \uc4f0\uace0 \ub18d\uae30\uad6c\ub294 \uac04\uc11d\uae30\ub97c \uc37c\uc5b4\uc694.\"},{\"q\":\"\uccad\ub3d9\uae30 \uc2dc\ub300\uc5d0 \ub9cc\ub4e0 \uc544\uc8fc \ud070 \ub3cc\ubb34\ub364\uc73c\ub85c, \uc9c0\ubc30\uc790\uc758 \ud798\uc744 \ubcf4\uc5ec \uc8fc\ub294 \uc720\uc801\uc740?\",\"choices\":[\"\uc6c0\uc9d1\",\"\uace0\uc778\ub3cc\",\"\ub9c9\uc9d1\",\"\ube57\uc0b4\ubb34\ub2ac \ud1a0\uae30\",\"\ub3d9\uad74 \uc9d1\"],\"ans\":1,\"explain\":\"\uace0\uc778\ub3cc\uc740 \ud798 \uc788\ub294 \uc9c0\ubc30\uc790\uc758 \ubb34\ub364\uc73c\ub85c \uacc4\uae09 \uc0ac\ud68c\uc758 \ub4f1\uc7a5\uc744 \ubcf4\uc5ec \uc918\uc694.\"},{\"q\":\"\uc120\uc0ac \uc2dc\ub300 \uc0ac\ub78c\ub4e4\uc774 '\ubd88'\uc744 \uc0ac\uc6a9\ud558\uac8c \ub418\uba74\uc11c \ub2ec\ub77c\uc9c4 \uc810\uc73c\ub85c \uc54c\ub9de\uc9c0 \uc54a\uc740 \uac83\uc740?\",\"choices\":[\"\uc74c\uc2dd\uc744 \uc775\ud600 \uba39\uc5c8\ub2e4\",\"\ucd94\uc6b4 \uaca8\uc6b8\uc744 \uc774\uaca8\ub0c8\ub2e4\",\"\uc0ac\ub098\uc6b4 \uc9d0\uc2b9\uc744 \ucad3\uc544\ub0c8\ub2e4\",\"\ubc24\uc5d0 \uc8fc\ubcc0\uc744 \ubc1d\ud614\ub2e4\",\"\uc885\uc774\uc5d0 \uae00\uc790\ub97c \uc778\uc1c4\ud588\ub2e4\"],\"ans\":4,\"explain\":\"\uc885\uc774 \uc778\uc1c4\ub294 \ud6e8\uc52c \ub4a4 \uc2dc\ub300\uc758 \uc77c\uc774\uc5d0\uc694.\"},{\"q\":\"\uc2dc\ub300 \uc21c\uc11c\uac00 \ubc14\ub974\uac8c \uc774\uc5b4\uc9c4 \uac83\uc740?\",\"choices\":[\"\uad6c\uc11d\uae30 \u2192 \uc2e0\uc11d\uae30 \u2192 \uccad\ub3d9\uae30\",\"\uc2e0\uc11d\uae30 \u2192 \uad6c\uc11d\uae30 \u2192 \uccad\ub3d9\uae30\",\"\uccad\ub3d9\uae30 \u2192 \uc2e0\uc11d\uae30 \u2192 \uad6c\uc11d\uae30\",\"\uad6c\uc11d\uae30 \u2192 \uccad\ub3d9\uae30 \u2192 \uc2e0\uc11d\uae30\",\"\uc2e0\uc11d\uae30 \u2192 \uccad\ub3d9\uae30 \u2192 \uad6c\uc11d\uae30\"],\"ans\":0,\"explain\":\"\uad6c\uc11d\uae30 \u2192 \uc2e0\uc11d\uae30 \u2192 \uccad\ub3d9\uae30 \uc21c\uc11c\ub85c \ub3c4\uad6c\uac00 \ubc1c\uc804\ud588\uc5b4\uc694.\"}]}";
+  function seedQuizIfMissing(){
+    if (storageGet(SEED_QUIZ_KEY) !== null) return false;
+    storageSet(SEED_QUIZ_KEY, SEED_QUIZ_JSON);
+    return true;
+  }
+
+  /* =========================================================
+     ☁️ 실시간 동기화 — 폰 미니앱 ↔ 태블릿 단독 웹 (Firebase RTDB)
+     · winterLecture.* 저장 키를 '키 하나' 단위로 주고받는다.
+     · 키마다 마지막으로 바뀐 시각(ts)을 남겨, 늦게 도착한 옛 값이
+       새 값을 덮어쓰지 않게 한다.
+     · 저장 위치: boards/{가족코드}/lectures/{state,ts,info}.json
+       (겨울방학 보드의 boards/{가족코드}/state.json 과 섞이지 않는다)
+     · 폰 미니앱: app.py가 Firebase를 대신 부른다 (api/sync)
+     · 단독 웹(lectures.html): Firebase에 바로 붙는다 (__LECTURE_SYNC_MODE = 'direct')
+     ========================================================= */
+  var SYNC_DEFAULT_CODE = '';   /* 폰 미니앱 기본 가족 코드 — 단독 웹 빌드에서는 비운다 */
+  var SYNC_ROOT = 'boards';
+  var SYNC_LEAF = 'lectures';
+  var SYNC_APP_TAG = 'siho-lecture-board';
+  var SYNC_DB_URL = 'https://siho-board-default-rtdb.firebaseio.com';
+  var SYNC_PREFIX = PREFIX;
+  var SYNC_META_KEY = PREFIX + '__sync';
+  var SYNC_WATCH_MS = 1500;
+  var SYNC_POLL_MS = 20000;
+  var SYNC_PUSH_DELAY = 350;
+  var SYNC_DIRECT = (window.__LECTURE_SYNC_MODE === 'direct');
+  var SYNC_CODE_RE = /^[A-Za-z0-9_-]{4,40}$/;
+
+  var syncStarted = false;
+  var syncCode = '';
+  var syncReady = false;
+  var syncDevice = '';
+  var syncTs = {};            /* 저장키 → 마지막으로 바뀐 시각 */
+  var syncSnap = {};          /* 저장키 → 이 기기에서 마지막으로 확인한 값 (없으면 null) */
+  var syncDirty = {};         /* 클라우드로 아직 못 보낸 키 */
+  var syncFirstPass = true;
+  var syncBusy = false;
+  var syncPushing = false;
+  var syncApplyLock = false;
+  var syncPushTimer = null;
+  var syncMetaTimer = null;
+  var syncLastOkAt = 0;
+  var syncLastError = '';
+  var syncUi = {};
+
+  function syncNow(){ return Date.now(); }
+  function syncSafe(key){ return String(key).replace(/\./g, '~'); }
+  function syncRawKey(key){ return String(key).replace(/~/g, '.'); }
+
+  /* ---------- 이 기기에 저장된 동기화 상태(기기 id + 키별 시각) ---------- */
+  function syncLoadMeta(){
+    var m = null;
+    try { m = JSON.parse(storageGet(SYNC_META_KEY)); } catch(e){ m = null; }
+    if (!m || typeof m !== 'object') m = { code: SYNC_DEFAULT_CODE, device: '', ts: {} };
+    if (typeof m.code !== 'string') m.code = SYNC_DEFAULT_CODE;
+    if (!m.ts || typeof m.ts !== 'object') m.ts = {};
+    if (typeof m.device !== 'string' || !m.device) m.device = 'dev' + Math.random().toString(36).slice(2, 10);
+    syncCode = SYNC_CODE_RE.test(m.code) ? m.code : '';
+    syncDevice = m.device;
+    syncTs = m.ts;
+  }
+
+  function syncMetaJson(){
+    return JSON.stringify({ code: syncCode, device: syncDevice, ts: syncTs, at: syncNow() });
+  }
+  function syncSaveMeta(){
+    if (syncMetaTimer) return;
+    syncMetaTimer = window.setTimeout(function(){
+      syncMetaTimer = null;
+      storageSet(SYNC_META_KEY, syncMetaJson());
+    }, 250);
+  }
+  function syncSaveMetaNow(){
+    if (syncMetaTimer){ window.clearTimeout(syncMetaTimer); syncMetaTimer = null; }
+    storageSet(SYNC_META_KEY, syncMetaJson());
+  }
+
+  /* ---------- 이 기기의 저장 값 (동기화 대상) ---------- */
+  function syncLocalMap(){
+    var out = {}, keys = storageKeys();
+    for (var i = 0; i < keys.length; i++){
+      var k = keys[i];
+      if (k.indexOf(SYNC_PREFIX) !== 0) continue;
+      if (k.indexOf(SYNC_PREFIX + '__') === 0) continue;   /* 동기화 자체 기록은 빼 둔다 */
+      var v = storageGet(k);
+      if (v !== null) out[k] = v;
+    }
+    return out;
+  }
+
+  /* ---------- 통신 ---------- */
+  function syncHttp(url, method, body){
+    if (typeof window.fetch !== 'function') return Promise.reject(new Error('fetch-not-supported'));
+    var init = { method: method || 'GET', cache: 'no-store', credentials: 'omit' };
+    if (body !== undefined && body !== null){
+      init.headers = { 'Content-Type': 'application/json' };
+      init.body = JSON.stringify(body);
+    }
+    return window.fetch(url, init).then(function(res){
+      if (!res || res.ok !== true){
+        var err = new Error('http-' + (res && res.status ? res.status : '?'));
+        err.status = res && typeof res.status === 'number' ? res.status : 0;
+        throw err;
+      }
+      if (typeof res.text !== 'function') return null;
+      return res.text().then(function(t){
+        if (!t) return null;
+        try { return JSON.parse(t); } catch(e){ return null; }
+      });
+    });
+  }
+
+  function syncBase(){
+    return SYNC_DB_URL.replace(/\/+$/, '') + '/' + SYNC_ROOT + '/' + encodeURIComponent(syncCode) + '/' + SYNC_LEAF;
+  }
+  function syncApi(query){
+    return 'api/sync?code=' + encodeURIComponent(syncCode) + (query ? '&' + query : '');
+  }
+  function syncFetchAll(){
+    return SYNC_DIRECT ? syncHttp(syncBase() + '.json', 'GET') : syncHttp(syncApi('all=1'), 'GET');
+  }
+  function syncFetchTs(){
+    return SYNC_DIRECT ? syncHttp(syncBase() + '/ts.json', 'GET') : syncHttp(syncApi('part=ts'), 'GET');
+  }
+  function syncFetchKey(safe){
+    var s = encodeURIComponent(safe);
+    return SYNC_DIRECT
+      ? syncHttp(syncBase() + '/state/' + s + '.json', 'GET')
+      : syncHttp(syncApi('key=' + s), 'GET');
+  }
+  function syncSend(stateMap, tsMap){
+    if (SYNC_DIRECT){
+      /* 태블릿(단독 웹): Firebase에 바로 쓴다. 키 단위로 합쳐 쓰므로 다른 기기 기록을 지우지 않는다 */
+      return syncHttp(syncBase() + '/state.json', 'PATCH', stateMap)
+        .then(function(){ return syncHttp(syncBase() + '/ts.json', 'PATCH', tsMap); })
+        .then(function(){
+          return syncHttp(syncBase() + '/info.json', 'PUT', {
+            app: SYNC_APP_TAG, v: 1, updatedAt: syncNow(), device: syncDevice
+          });
+        });
+    }
+    /* 폰 미니앱: app.py가 Firebase까지 대신 다녀온다 */
+    return syncHttp(syncApi(''), 'PATCH', {
+      app: SYNC_APP_TAG, v: 1, updatedAt: syncNow(), device: syncDevice, state: stateMap, ts: tsMap
+    });
+  }
+
+  /* ---------- 화면 상태 표시 ---------- */
+  function syncStampText(ms){
+    try {
+      var d = new Date(ms);
+      return pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+    } catch(e){ return ''; }
+  }
+  function syncPaint(){
+    if (!syncUi.pill) return;
+    var state = !syncReady ? 'off'
+      : ((syncBusy || syncPushing) ? 'busy'
+      : (syncLastError ? 'err' : (syncLastOkAt ? 'on' : 'busy')));
+    var label = state === 'off' ? '미연결' : (state === 'busy' ? '동기화 중' : (state === 'err' ? '오프라인 오류' : '연결됨'));
+    syncUi.pill.setAttribute('data-sync', state);
+    syncUi.pill.textContent = label;
+    var st = syncUi.status;
+    if (st){
+      st.setAttribute('data-tone', state === 'on' ? 'ok' : (state === 'err' ? 'err' : ''));
+      if (state === 'off') st.textContent = '가족 동기화 코드를 넣고 [연결 · 저장]을 누르면 폰·태블릿이 같은 기록을 써요.';
+      else if (state === 'busy') st.textContent = '동기화 중이에요…';
+      else if (state === 'err') st.textContent = '오프라인 오류 · 인터넷 연결을 확인해 주세요. 다시 자동으로 시도할게요.';
+      else st.textContent = '연결됨 · 마지막 동기화 ' + syncStampText(syncLastOkAt) + ' · 폰과 맞춰져 있어요';
+    }
+  }
+  function syncMarkOk(){ syncLastOkAt = syncNow(); syncLastError = ''; }
+  function syncMarkError(err){ syncLastError = (err && err.message) ? err.message : 'error'; }
+  function syncSayWarn(msg){
+    if (!syncUi.status) return;
+    syncUi.status.setAttribute('data-tone', 'warn');
+    syncUi.status.textContent = msg;
+  }
+
+  /* ---------- 이 기기에서 바뀐 값을 찾아 올릴 목록에 담기 ---------- */
+  function syncWatch(){
+    if (!syncStarted || !syncReady || syncApplyLock) return;
+    var cur = syncLocalMap();
+    var now = syncNow();
+    var dirty = [], i, k;
+    var keys = Object.keys(cur);
+    for (i = 0; i < keys.length; i++){ k = keys[i]; if (syncSnap[k] !== cur[k]) dirty.push(k); }
+    var old = Object.keys(syncSnap);
+    for (i = 0; i < old.length; i++){
+      k = old[i];
+      if (syncSnap[k] === null) continue;
+      if (!Object.prototype.hasOwnProperty.call(cur, k)) dirty.push(k);
+    }
+    if (!dirty.length) return;
+    for (i = 0; i < dirty.length; i++){
+      k = dirty[i];
+      syncTs[k] = now;
+      syncSnap[k] = Object.prototype.hasOwnProperty.call(cur, k) ? cur[k] : null;
+      syncDirty[k] = 1;
+    }
+    syncSaveMeta();
+    syncSchedulePush();
+    syncPaint();
+  }
+
+  function syncSchedulePush(){
+    if (syncPushTimer) window.clearTimeout(syncPushTimer);
+    syncPushTimer = window.setTimeout(function(){
+      syncPushTimer = null;
+      syncPushNow();
+    }, SYNC_PUSH_DELAY);
+  }
+
+  function syncPushNow(){
+    if (!syncReady) return Promise.resolve(false);
+    var keys = Object.keys(syncDirty);
+    if (!keys.length) return Promise.resolve(true);
+    var stateMap = {}, tsMap = {}, sent = {}, i, k, cur;
+    for (i = 0; i < keys.length; i++){
+      k = keys[i];
+      cur = storageGet(k);
+      stateMap[syncSafe(k)] = (cur === null) ? null : cur;
+      tsMap[syncSafe(k)] = Number(syncTs[k]) || syncNow();
+      sent[k] = cur;
+    }
+    syncPushing = true; syncPaint();
+    return syncSend(stateMap, tsMap).then(function(){
+      for (i = 0; i < keys.length; i++){
+        if (storageGet(keys[i]) === sent[keys[i]]) delete syncDirty[keys[i]];
+      }
+      syncMarkOk();
+      syncPushing = false; syncPaint();
+      return true;
+    }).catch(function(err){
+      syncMarkError(err);
+      syncPushing = false; syncPaint();
+      return false;
+    });
+  }
+
+  /* ---------- 다른 기기 값을 이 기기에 반영 ---------- */
+  /*  r > l  : 클라우드 값이 더 최근 → 이 기기에 반영
+      r == l : 시각이 같음 → 내용이 다르면 이 기기에서 방금 바꾼 것이므로 이 기기 값을 올린다
+      r < l  : 이 기기 값이 더 최근 → 그대로 두고(올릴 목록에 있음) */
+  function syncApplyOne(key, val, remoteTs){
+    var cur = storageGet(key);
+    var hasLocal = (cur !== null);
+    var next = (val === null || val === undefined) ? null : (typeof val === 'string' ? val : JSON.stringify(val));
+    var r = Number(remoteTs) || 0;
+    var l = Number(syncTs[key]) || 0;
+
+    if (hasLocal && next !== null && cur === next){          /* 이미 같은 값 */
+      syncTs[key] = Math.max(l, r);
+      syncSnap[key] = cur;
+      return false;
+    }
+    if (hasLocal && r === l && r > 0){                        /* 같은 시각 · 내용이 다름 = 이 기기에서 바꾼 것 */
+      syncTs[key] = syncNow();
+      syncSnap[key] = cur;
+      syncDirty[key] = 1;
+      return false;
+    }
+    if (next === null){
+      if (!hasLocal){
+        syncTs[key] = Math.max(l, r);
+        syncSnap[key] = null;
+        return false;
+      }
+      if (l > r) return false;                                /* 클라우드 쪽이 옛 삭제 기록이면 이 기기 값을 지킨다 */
+      storageRemove(key);
+      syncSnap[key] = null;
+    } else {
+      storageSet(key, next);
+      syncSnap[key] = next;
+    }
+    syncTs[key] = Math.max(l, r);
+    return true;
+  }
+
+  function syncApplyBulk(doc, force){
+    var state = (doc && typeof doc === 'object' && doc.state && typeof doc.state === 'object') ? doc.state : {};
+    var rts = (doc && typeof doc === 'object' && doc.ts && typeof doc.ts === 'object') ? doc.ts : {};
+    var changed = false;
+    var all = Object.keys(rts);
+    for (var i = 0; i < all.length; i++){
+      var sk = all[i], rk = syncRawKey(sk);
+      var val = Object.prototype.hasOwnProperty.call(state, sk) ? state[sk] : null;
+      var r = Number(rts[sk]) || 0;
+      var l = Number(syncTs[rk]) || 0;
+      if (force) r = Math.max(r, l + 1);
+      else if (r < l) continue;
+      if (syncApplyOne(rk, val, r)) changed = true;
+    }
+    return changed;
+  }
+
+  /* 클라우드에 없는 키 = 이 기기에서 새로 생긴 것 → 올릴 목록에 담는다 */
+  function syncMarkLocalOnly(rts){
+    var cur = syncLocalMap();
+    var mine = Object.keys(cur);
+    for (var j = 0; j < mine.length; j++){
+      if (!Object.prototype.hasOwnProperty.call(rts || {}, syncSafe(mine[j]))){
+        syncTs[mine[j]] = syncNow();
+        syncSnap[mine[j]] = cur[mine[j]];
+        syncDirty[mine[j]] = 1;
+      }
+    }
+  }
+
+  function syncApplyKeys(safeKeys, rts){
+    var jobs = [];
+    for (var i = 0; i < safeKeys.length; i++){
+      jobs.push((function(safe){
+        return syncFetchKey(safe).then(function(val){
+          return syncApplyOne(syncRawKey(safe), val, rts[safe]);
+        }, function(){ return false; });
+      })(safeKeys[i]));
+    }
+    return Promise.all(jobs).then(function(results){
+      for (var j = 0; j < results.length; j++){ if (results[j]) return true; }
+      return false;
+    });
+  }
+
+  /* ---------- 한 번 맞추기: 받을 것 받고 → 올릴 것 올리기 ---------- */
+  function syncPull(){
+    if (!syncReady || syncBusy) return Promise.resolve(false);
+    syncBusy = true; syncPaint();
+    return syncFetchTs().then(function(tsDoc){
+      var rts = (tsDoc && typeof tsDoc === 'object') ? tsDoc : {};
+      var all = Object.keys(rts);
+      var need = [];
+      for (var i = 0; i < all.length; i++){
+        var rk = syncRawKey(all[i]);
+        var r = Number(rts[all[i]]) || 0;
+        var l = Number(syncTs[rk]) || 0;
+        if (r > l) need.push(all[i]);
+        else if (syncFirstPass && r > 0 && r === l) need.push(all[i]);
+      }
+      if (!all.length){
+        /* 클라우드가 비어 있으면 이 기기 기록을 올린다 */
+        syncMarkLocalOnly({});
+        return false;
+      }
+      if (need.length > 4){
+        return syncFetchAll().then(function(doc){
+          var c = syncApplyBulk(doc, false);
+          syncMarkLocalOnly(rts);
+          return c;
+        });
+      }
+      if (!need.length){
+        syncMarkLocalOnly(rts);
+        return false;
+      }
+      return syncApplyKeys(need, rts).then(function(changed){
+        syncMarkLocalOnly(rts);
+        return changed;
+      });
+    }).then(function(changed){
+      syncFirstPass = false;
+      syncMarkOk();
+      syncSaveMeta();
+      if (changed) syncRedraw();
+      if (Object.keys(syncDirty).length) return syncPushNow().then(function(){ return changed; });
+      return changed;
+    }).catch(function(err){
+      syncMarkError(err);
+      syncFirstPass = false;
+      return false;
+    }).then(function(changed){
+      syncBusy = false; syncPaint();
+      return changed;
+    });
+  }
+
+  /* ⬇️ 클라우드 기록 불러오기 — 클라우드 값을 이 기기에 그대로 덮어쓴다 */
+  function syncForcePull(){
+    if (!syncReady || syncBusy) return Promise.resolve(false);
+    syncWatch();
+    syncBusy = true; syncPaint();
+    return syncPushNow().then(function(){
+      return syncFetchAll();
+    }).then(function(doc){
+      var rts = (doc && typeof doc === 'object' && doc.ts && typeof doc.ts === 'object') ? doc.ts : {};
+      var changed = syncApplyBulk(doc, true);
+      syncMarkLocalOnly(rts);
+      syncFirstPass = false;
+      syncMarkOk();
+      syncSaveMeta();
+      if (changed) syncRedraw();
+      if (Object.keys(syncDirty).length) return syncPushNow().then(function(){ return changed; });
+      return changed;
+    }).catch(function(err){
+      syncMarkError(err);
+      return false;
+    }).then(function(changed){
+      syncBusy = false; syncPaint();
+      return changed;
+    });
+  }
+
+  /* ---------- 받은 값을 화면에 다시 그리기 ---------- */
+  function syncRedraw(){
+    syncApplyLock = true;
+    try { render(); } catch(e){ /* 그리기 실패해도 저장 값은 그대로 */ }
+    syncApplyLock = false;
+  }
+
+  function syncKick(){
+    if (!syncStarted || !syncReady) return;
+    syncWatch();
+    syncPull();
+  }
+  /* 화면에서 직접 바꾼 값(다 들었어요·채점하기)은 바로 올릴 목록에 담는다 */
+  function syncAfterAction(){
+    if (!syncStarted || !syncReady) return;
+    syncWatch();
+  }
+
+  function syncNudgeCode(){
+    syncSayWarn('먼저 가족 동기화 코드를 넣고 [연결 · 저장]을 눌러 주세요.');
+    if (syncUi.input){ try { syncUi.input.focus(); } catch(e){} }
+  }
+
+  function syncOnSave(){
+    var raw = trim(syncUi.input ? syncUi.input.value : '');
+    if (!SYNC_CODE_RE.test(raw)){
+      syncSayWarn('가족 코드는 영문·숫자·-·_ 4~40자로 넣어 주세요. (겨울방학 보드와 같은 코드예요)');
+      return;
+    }
+    var changed = raw !== syncCode;
+    if (changed){
+      syncCode = raw;
+      syncReady = true;
+      syncTs = {};
+      syncDirty = {};
+      syncFirstPass = true;
+      syncLastOkAt = 0;
+      syncLastError = '';
+      syncSnap = syncLocalMap();
+      syncSaveMetaNow();
+      if (syncUi.input) syncUi.input.blur();
+      announce('가족 코드를 저장했어요. 클라우드 기록과 맞추는 중이에요.');
+      syncPull();
+    } else {
+      syncReady = true;
+      syncSaveMetaNow();
+      if (syncUi.input) syncUi.input.blur();
+      announce('가족 코드가 저장돼 있어요. 지금 기록을 맞춰요.');
+      syncKick();
+    }
+    syncPaint();
+  }
+
+  function syncOnPullBtn(){
+    if (!syncReady){ syncNudgeCode(); return; }
+    announce('클라우드 기록을 불러오는 중이에요.');
+    syncForcePull().then(function(changed){
+      announce(changed ? '클라우드 기록을 이 기기에 불러왔어요.' : '이 기기에 이미 같은 기록이에요.');
+    });
+  }
+
+  function syncOnPushBtn(){
+    if (!syncReady){ syncNudgeCode(); return; }
+    syncWatch();
+    syncPushNow().then(function(ok){
+      if (ok) announce('지금 기록을 클라우드에 맞췄어요.');
+      syncPull();
+    });
+  }
+
+  function syncStart(){
+    if (syncStarted) return;
+    syncUi = {
+      pill: el('syncPill'), status: el('syncStatus'), input: el('syncCode'),
+      save: el('syncSaveBtn'), pull: el('syncPullBtn'), push: el('syncPushBtn')
+    };
+    syncLoadMeta();
+    if (syncUi.input) syncUi.input.value = syncCode;
+    syncReady = !!syncCode;
+    syncSnap = syncLocalMap();
+    syncStarted = true;
+
+    if (syncUi.save) syncUi.save.addEventListener('click', syncOnSave);
+    if (syncUi.pull) syncUi.pull.addEventListener('click', syncOnPullBtn);
+    if (syncUi.push) syncUi.push.addEventListener('click', syncOnPushBtn);
+    if (syncUi.input) syncUi.input.addEventListener('keydown', function(ev){
+      if (ev.key === 'Enter'){ ev.preventDefault(); syncOnSave(); }
+    });
+    window.addEventListener('storage', function(ev){
+      if (!ev || !ev.key) return;
+      if (ev.key.indexOf(SYNC_PREFIX) !== 0) return;
+      if (ev.key.indexOf(SYNC_PREFIX + '__') === 0) return;
+      syncWatch();
+    });
+    window.setInterval(function(){
+      if (document.hidden) return;
+      syncWatch();
+    }, SYNC_WATCH_MS);
+    window.setInterval(function(){
+      if (document.hidden) return;
+      syncPull();
+    }, SYNC_POLL_MS);
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) syncKick(); });
+    window.addEventListener('focus', syncKick);
+    window.addEventListener('online', syncKick);
+    window.addEventListener('pagehide', function(){
+      if (syncReady && Object.keys(syncDirty).length) syncPushNow();
+    });
+    syncPaint();
+    if (syncReady) syncKick();
+  }
+
+  function init(){
+    linkStage = el('linkStage');
+    el('p2Btn').addEventListener('click', function(){ toggle('p2'); });
+    el('p3Btn').addEventListener('click', function(){ toggle('p3'); });
+    el('heroQuizBtn').addEventListener('click', onHeroQuizClick);
+    el('p2QuizBtn').addEventListener('click', function(){ onSlotQuizClick('p2'); });
+    el('p3QuizBtn').addEventListener('click', function(){ onSlotQuizClick('p3'); });
+    el('qSubmit').addEventListener('click', function(){
+      var cur = currentQuiz(readQuizzes());
+      if (cur) gradeQuiz(cur.id);
+    });
+    el('qRetryTop').addEventListener('click', function(){
+      var cur = currentQuiz(readQuizzes());
+      if (cur) retryQuiz(cur.id);
+    });
+    el('qRetryBottom').addEventListener('click', function(){
+      var cur = currentQuiz(readQuizzes());
+      if (cur) retryQuiz(cur.id);
+    });
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) render(); });
+    seedQuizIfMissing();
+    render();
+    syncStart();
+  }
+
+  /* 테스트 훅 */
+  if (typeof window.__forceDate === 'undefined') window.__forceDate = null;
+  window.__lectureBoard = {
+    render: render,
+    setDate: function(v){ window.__forceDate = v; render(); },
+    todayInfo: todayInfo,
+    toggle: toggle,
+    readRecords: readRecords,
+    courses: COURSES,
+    schedule: SCHEDULE,
+    readQuizzes: readQuizzes,
+    quizResult: readQuizResult,
+    selectQuiz: selectQuiz,
+    grade: gradeQuiz,
+    retry: retryQuiz,
+    quizViews: function(){ return qState.views; },
+    quizForSlot: quizForSlot,
+    seedQuizIfMissing: seedQuizIfMissing,
+    sync: {
+      start: syncStart, kick: syncKick, pull: syncPull, forcePull: syncForcePull, push: syncPushNow,
+      watch: syncWatch, save: syncOnSave, afterAction: syncAfterAction, paint: syncPaint,
+      status: function(){
+        return { started: syncStarted, code: syncCode, ready: syncReady, device: syncDevice, busy: syncBusy,
+          pushing: syncPushing, err: syncLastError, okAt: syncLastOkAt, dirty: Object.keys(syncDirty),
+          ts: syncTs, snap: syncSnap, direct: SYNC_DIRECT };
+      }
+    }
+  };
+
+  init();
+})();
+</script>
+</body>
+</html>
